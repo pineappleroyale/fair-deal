@@ -1,0 +1,25 @@
+{
+  "description": "Quicknet round arithmetic. roundAt takes Unix seconds; timeOf returns Unix seconds; selectDrandRound takes the commitment time in Unix milliseconds and returns roundAt((t + 3000) / 1000) + 1.",
+  "roundAt": [
+    { "unixSeconds": 1692803367, "round": 1 },
+    { "unixSeconds": 1692803369.999, "round": 1 },
+    { "unixSeconds": 1692803370, "round": 2 },
+    { "unixSeconds": 1795698719.999, "round": 34298451 },
+    { "unixSeconds": 1795698720, "round": 34298452 },
+    { "unixSeconds": 1796078365.5, "round": 34425000 }
+  ],
+  "timeOf": [
+    { "round": 1, "unixSeconds": 1692803367 },
+    { "round": 2, "unixSeconds": 1692803370 },
+    { "round": 34298452, "unixSeconds": 1795698720 },
+    { "round": 34425000, "unixSeconds": 1796078364 }
+  ],
+  "selectDrandRound": [
+    { "commitTimeMs": 1692803364000, "drandRound": 2 },
+    { "commitTimeMs": 1692803366999, "drandRound": 2 },
+    { "commitTimeMs": 1796078360999, "drandRound": 34425000 },
+    { "commitTimeMs": 1796078361000, "drandRound": 34425001 },
+    { "commitTimeMs": 1796078363999, "drandRound": 34425001 },
+    { "commitTimeMs": 1795688102120, "drandRound": 34294914 }
+  ]
+}

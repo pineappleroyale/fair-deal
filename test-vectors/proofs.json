@@ -1,0 +1,2814 @@
+{
+  "description": "Proof files (format version 1) with the beacon a relay returned (null: no relay answered) and the expected checks and per-hand statuses. The deals come from the first round of deals.json, seen from seat 0. malformed lists proofs that must be rejected as invalid files, with the JSON path of the offending value.",
+  "cases": [
+    {
+      "name": "all hands verified",
+      "proof": {
+        "format": "fair-deal-proof",
+        "formatVersion": 1,
+        "algorithm": "pineapple-deck-v1",
+        "drandChainHash": "52db9ba70e0cc0f6eaf7803dd07447a1f5477735fd3f661792ba94600c84e971",
+        "matchId": "test-match-A",
+        "roundId": "test-round-A",
+        "viewerSeat": 0,
+        "commitment": "467d2f910f8a46cb63cef705709263513447678f96a23945e3d4682b95302069",
+        "drandRound": 34425000,
+        "commitmentReceivedAt": "2026-11-30T22:39:19.800Z",
+        "drandLatestRoundAtReceipt": 34424998,
+        "serverSeed": "e5e567ddee55a4eb7aeff1989bc0c4e61499a884df718ecec2fc0b5bba51f348",
+        "hands": [
+          {
+            "number": 1,
+            "handId": "test-hand-A1",
+            "status": "derived",
+            "context": {
+              "seats": 2,
+              "buttonSeat": 1,
+              "core": "pineapple",
+              "deckMode": "standard52",
+              "fantasylandCardsBySeat": { "0": null, "1": null }
+            },
+            "ownPulls": [
+              { "kind": "street", "street": 1, "cards": ["4d", "6h", "7h", "Ac", "As"] },
+              { "kind": "street", "street": 2, "cards": ["3h", "4s", "7d"] },
+              { "kind": "street", "street": 3, "cards": ["2h", "5h", "Qc"] },
+              { "kind": "street", "street": 4, "cards": ["5c", "7s", "Qd"] },
+              { "kind": "street", "street": 5, "cards": ["8h", "Ah", "Ts"] }
+            ],
+            "opponentFinalBoards": {
+              "1": {
+                "top": ["3c", "Th", "Kd"],
+                "middle": ["Qh", "6c", "8d", "8c", "2s"],
+                "bottom": ["4c", "7c", "6s", "5d", "Jc"]
+              }
+            }
+          },
+          {
+            "number": 2,
+            "handId": "test-hand-A2",
+            "status": "derived",
+            "context": {
+              "seats": 2,
+              "buttonSeat": 0,
+              "core": "pineapple",
+              "deckMode": "standard52",
+              "fantasylandCardsBySeat": { "0": 14, "1": null }
+            },
+            "ownPulls": [
+              {
+                "kind": "fantasyland",
+                "cards": ["2c", "2s", "3c", "4h", "5d", "5h", "7c", "7d", "9h", "Ac", "As", "Qs", "Td", "Th"]
+              }
+            ],
+            "opponentFinalBoards": {
+              "1": {
+                "top": ["7s", "Jh", "4c"],
+                "middle": ["3d", "Qh", "9s", "9c", "Qd"],
+                "bottom": ["8s", "Tc", "Qc", "Jd", "Js"]
+              }
+            }
+          },
+          {
+            "number": 3,
+            "handId": "test-hand-A3",
+            "status": "derived",
+            "context": {
+              "seats": 2,
+              "buttonSeat": 1,
+              "core": "pineapple",
+              "deckMode": "standard52",
+              "fantasylandCardsBySeat": { "0": 15, "1": 14 }
+            },
+            "ownPulls": [
+              {
+                "kind": "fantasyland",
+                "cards": ["2h", "3s", "4s", "5c", "5h", "5s", "6d", "6s", "7h", "8c", "Jc", "Js", "Qd", "Th", "Ts"]
+              }
+            ],
+            "opponentFinalBoards": {
+              "1": {
+                "top": ["9c", "4d", "As"],
+                "middle": ["Kh", "2d", "7s", "Tc", "Qh"],
+                "bottom": ["8d", "7d", "Ks", "3d", "Ah"]
+              }
+            }
+          },
+          {
+            "number": 4,
+            "handId": "test-hand-A4",
+            "status": "derived",
+            "context": {
+              "seats": 2,
+              "buttonSeat": 0,
+              "core": "pineapple",
+              "deckMode": "standard52",
+              "fantasylandCardsBySeat": { "0": null, "1": 16 }
+            },
+            "ownPulls": [
+              { "kind": "street", "street": 1, "cards": ["2s", "3s", "4h", "7h", "Kd"] },
+              { "kind": "street", "street": 2, "cards": ["2d", "9s", "Th"] },
+              { "kind": "street", "street": 3, "cards": ["8c", "8d", "Kc"] },
+              { "kind": "street", "street": 4, "cards": ["3h", "5s", "6s"] },
+              { "kind": "street", "street": 5, "cards": ["2h", "4c", "Ad"] }
+            ],
+            "opponentFinalBoards": {
+              "1": {
+                "top": ["Kh", "Jc", "9d"],
+                "middle": ["6d", "5c", "8s", "6c", "7s"],
+                "bottom": ["3c", "5d", "4d", "5h", "Ts"]
+              }
+            }
+          }
+        ]
+      },
+      "beacon": {
+        "round": 34425000,
+        "signature": "90b03df461f6e8e78828833051d83771523cfc239cea0bb46fc363bc1f5d4e1b328a8972623d43e2de5ca9b9e80d5a44",
+        "randomness": "b5aad3a59d649ee8993e93c2b2a61c737fbb8c83e260514600ded6fdc0deb4fa"
+      },
+      "expected": {
+        "commitment": true,
+        "beacon": true,
+        "timingAttested": true,
+        "consistency": true,
+        "hands": [
+          { "number": 1, "status": "verified", "notAttestedReasons": [], "issues": [] },
+          { "number": 2, "status": "verified", "notAttestedReasons": [], "issues": [] },
+          { "number": 3, "status": "verified", "notAttestedReasons": [], "issues": [] },
+          { "number": 4, "status": "verified", "notAttestedReasons": [], "issues": [] }
+        ]
+      }
+    },
+    {
+      "name": "revealed seed does not match the commitment",
+      "proof": {
+        "format": "fair-deal-proof",
+        "formatVersion": 1,
+        "algorithm": "pineapple-deck-v1",
+        "drandChainHash": "52db9ba70e0cc0f6eaf7803dd07447a1f5477735fd3f661792ba94600c84e971",
+        "matchId": "test-match-A",
+        "roundId": "test-round-A",
+        "viewerSeat": 0,
+        "commitment": "467d2f910f8a46cb63cef705709263513447678f96a23945e3d4682b95302069",
+        "drandRound": 34425000,
+        "commitmentReceivedAt": "2026-11-30T22:39:19.800Z",
+        "drandLatestRoundAtReceipt": 34424998,
+        "serverSeed": "4ac23fb3c0ad795fb012b2b0c535f16a7c8b77f2364ba1be2864077f2cd2ae26",
+        "hands": [
+          {
+            "number": 1,
+            "handId": "test-hand-A1",
+            "status": "derived",
+            "context": {
+              "seats": 2,
+              "buttonSeat": 1,
+              "core": "pineapple",
+              "deckMode": "standard52",
+              "fantasylandCardsBySeat": { "0": null, "1": null }
+            },
+            "ownPulls": [
+              { "kind": "street", "street": 1, "cards": ["4d", "6h", "7h", "Ac", "As"] },
+              { "kind": "street", "street": 2, "cards": ["3h", "4s", "7d"] },
+              { "kind": "street", "street": 3, "cards": ["2h", "5h", "Qc"] },
+              { "kind": "street", "street": 4, "cards": ["5c", "7s", "Qd"] },
+              { "kind": "street", "street": 5, "cards": ["8h", "Ah", "Ts"] }
+            ],
+            "opponentFinalBoards": {
+              "1": {
+                "top": ["3c", "Th", "Kd"],
+                "middle": ["Qh", "6c", "8d", "8c", "2s"],
+                "bottom": ["4c", "7c", "6s", "5d", "Jc"]
+              }
+            }
+          },
+          {
+            "number": 2,
+            "handId": "test-hand-A2",
+            "status": "derived",
+            "context": {
+              "seats": 2,
+              "buttonSeat": 0,
+              "core": "pineapple",
+              "deckMode": "standard52",
+              "fantasylandCardsBySeat": { "0": 14, "1": null }
+            },
+            "ownPulls": [
+              {
+                "kind": "fantasyland",
+                "cards": ["2c", "2s", "3c", "4h", "5d", "5h", "7c", "7d", "9h", "Ac", "As", "Qs", "Td", "Th"]
+              }
+            ],
+            "opponentFinalBoards": {
+              "1": {
+                "top": ["7s", "Jh", "4c"],
+                "middle": ["3d", "Qh", "9s", "9c", "Qd"],
+                "bottom": ["8s", "Tc", "Qc", "Jd", "Js"]
+              }
+            }
+          },
+          {
+            "number": 3,
+            "handId": "test-hand-A3",
+            "status": "derived",
+            "context": {
+              "seats": 2,
+              "buttonSeat": 1,
+              "core": "pineapple",
+              "deckMode": "standard52",
+              "fantasylandCardsBySeat": { "0": 15, "1": 14 }
+            },
+            "ownPulls": [
+              {
+                "kind": "fantasyland",
+                "cards": ["2h", "3s", "4s", "5c", "5h", "5s", "6d", "6s", "7h", "8c", "Jc", "Js", "Qd", "Th", "Ts"]
+              }
+            ],
+            "opponentFinalBoards": {
+              "1": {
+                "top": ["9c", "4d", "As"],
+                "middle": ["Kh", "2d", "7s", "Tc", "Qh"],
+                "bottom": ["8d", "7d", "Ks", "3d", "Ah"]
+              }
+            }
+          },
+          {
+            "number": 4,
+            "handId": "test-hand-A4",
+            "status": "derived",
+            "context": {
+              "seats": 2,
+              "buttonSeat": 0,
+              "core": "pineapple",
+              "deckMode": "standard52",
+              "fantasylandCardsBySeat": { "0": null, "1": 16 }
+            },
+            "ownPulls": [
+              { "kind": "street", "street": 1, "cards": ["2s", "3s", "4h", "7h", "Kd"] },
+              { "kind": "street", "street": 2, "cards": ["2d", "9s", "Th"] },
+              { "kind": "street", "street": 3, "cards": ["8c", "8d", "Kc"] },
+              { "kind": "street", "street": 4, "cards": ["3h", "5s", "6s"] },
+              { "kind": "street", "street": 5, "cards": ["2h", "4c", "Ad"] }
+            ],
+            "opponentFinalBoards": {
+              "1": {
+                "top": ["Kh", "Jc", "9d"],
+                "middle": ["6d", "5c", "8s", "6c", "7s"],
+                "bottom": ["3c", "5d", "4d", "5h", "Ts"]
+              }
+            }
+          }
+        ]
+      },
+      "beacon": {
+        "round": 34425000,
+        "signature": "90b03df461f6e8e78828833051d83771523cfc239cea0bb46fc363bc1f5d4e1b328a8972623d43e2de5ca9b9e80d5a44",
+        "randomness": "b5aad3a59d649ee8993e93c2b2a61c737fbb8c83e260514600ded6fdc0deb4fa"
+      },
+      "expected": {
+        "commitment": false,
+        "beacon": true,
+        "timingAttested": true,
+        "consistency": true,
+        "hands": [
+          {
+            "number": 1,
+            "status": "failed",
+            "notAttestedReasons": [],
+            "issues": ["pull_mismatch", "pull_mismatch", "pull_mismatch", "pull_mismatch", "pull_mismatch", "board_cards_not_allocated"]
+          },
+          {
+            "number": 2,
+            "status": "failed",
+            "notAttestedReasons": [],
+            "issues": ["pull_mismatch", "board_cards_not_allocated"]
+          },
+          {
+            "number": 3,
+            "status": "failed",
+            "notAttestedReasons": [],
+            "issues": ["pull_mismatch", "board_cards_not_allocated"]
+          },
+          {
+            "number": 4,
+            "status": "failed",
+            "notAttestedReasons": [],
+            "issues": ["pull_mismatch", "pull_mismatch", "pull_mismatch", "pull_mismatch", "pull_mismatch", "board_cards_not_allocated"]
+          }
+        ]
+      }
+    },
+    {
+      "name": "a recorded pull differs from the recomputed deal",
+      "proof": {
+        "format": "fair-deal-proof",
+        "formatVersion": 1,
+        "algorithm": "pineapple-deck-v1",
+        "drandChainHash": "52db9ba70e0cc0f6eaf7803dd07447a1f5477735fd3f661792ba94600c84e971",
+        "matchId": "test-match-A",
+        "roundId": "test-round-A",
+        "viewerSeat": 0,
+        "commitment": "467d2f910f8a46cb63cef705709263513447678f96a23945e3d4682b95302069",
+        "drandRound": 34425000,
+        "commitmentReceivedAt": "2026-11-30T22:39:19.800Z",
+        "drandLatestRoundAtReceipt": 34424998,
+        "serverSeed": "e5e567ddee55a4eb7aeff1989bc0c4e61499a884df718ecec2fc0b5bba51f348",
+        "hands": [
+          {
+            "number": 1,
+            "handId": "test-hand-A1",
+            "status": "derived",
+            "context": {
+              "seats": 2,
+              "buttonSeat": 1,
+              "core": "pineapple",
+              "deckMode": "standard52",
+              "fantasylandCardsBySeat": { "0": null, "1": null }
+            },
+            "ownPulls": [
+              { "kind": "street", "street": 1, "cards": ["4d", "6h", "7h", "Ac", "As"] },
+              { "kind": "street", "street": 2, "cards": ["3h", "4s", "7d"] },
+              { "kind": "street", "street": 3, "cards": ["3c", "5h", "Qc"] },
+              { "kind": "street", "street": 4, "cards": ["5c", "7s", "Qd"] },
+              { "kind": "street", "street": 5, "cards": ["8h", "Ah", "Ts"] }
+            ],
+            "opponentFinalBoards": {
+              "1": {
+                "top": ["3c", "Th", "Kd"],
+                "middle": ["Qh", "6c", "8d", "8c", "2s"],
+                "bottom": ["4c", "7c", "6s", "5d", "Jc"]
+              }
+            }
+          },
+          {
+            "number": 2,
+            "handId": "test-hand-A2",
+            "status": "derived",
+            "context": {
+              "seats": 2,
+              "buttonSeat": 0,
+              "core": "pineapple",
+              "deckMode": "standard52",
+              "fantasylandCardsBySeat": { "0": 14, "1": null }
+            },
+            "ownPulls": [
+              {
+                "kind": "fantasyland",
+                "cards": ["2c", "2s", "3c", "4h", "5d", "5h", "7c", "7d", "9h", "Ac", "As", "Qs", "Td", "Th"]
+              }
+            ],
+            "opponentFinalBoards": {
+              "1": {
+                "top": ["7s", "Jh", "4c"],
+                "middle": ["3d", "Qh", "9s", "9c", "Qd"],
+                "bottom": ["8s", "Tc", "Qc", "Jd", "Js"]
+              }
+            }
+          },
+          {
+            "number": 3,
+            "handId": "test-hand-A3",
+            "status": "derived",
+            "context": {
+              "seats": 2,
+              "buttonSeat": 1,
+              "core": "pineapple",
+              "deckMode": "standard52",
+              "fantasylandCardsBySeat": { "0": 15, "1": 14 }
+            },
+            "ownPulls": [
+              {
+                "kind": "fantasyland",
+                "cards": ["2h", "3s", "4s", "5c", "5h", "5s", "6d", "6s", "7h", "8c", "Jc", "Js", "Qd", "Th", "Ts"]
+              }
+            ],
+            "opponentFinalBoards": {
+              "1": {
+                "top": ["9c", "4d", "As"],
+                "middle": ["Kh", "2d", "7s", "Tc", "Qh"],
+                "bottom": ["8d", "7d", "Ks", "3d", "Ah"]
+              }
+            }
+          },
+          {
+            "number": 4,
+            "handId": "test-hand-A4",
+            "status": "derived",
+            "context": {
+              "seats": 2,
+              "buttonSeat": 0,
+              "core": "pineapple",
+              "deckMode": "standard52",
+              "fantasylandCardsBySeat": { "0": null, "1": 16 }
+            },
+            "ownPulls": [
+              { "kind": "street", "street": 1, "cards": ["2s", "3s", "4h", "7h", "Kd"] },
+              { "kind": "street", "street": 2, "cards": ["2d", "9s", "Th"] },
+              { "kind": "street", "street": 3, "cards": ["8c", "8d", "Kc"] },
+              { "kind": "street", "street": 4, "cards": ["3h", "5s", "6s"] },
+              { "kind": "street", "street": 5, "cards": ["2h", "4c", "Ad"] }
+            ],
+            "opponentFinalBoards": {
+              "1": {
+                "top": ["Kh", "Jc", "9d"],
+                "middle": ["6d", "5c", "8s", "6c", "7s"],
+                "bottom": ["3c", "5d", "4d", "5h", "Ts"]
+              }
+            }
+          }
+        ]
+      },
+      "beacon": {
+        "round": 34425000,
+        "signature": "90b03df461f6e8e78828833051d83771523cfc239cea0bb46fc363bc1f5d4e1b328a8972623d43e2de5ca9b9e80d5a44",
+        "randomness": "b5aad3a59d649ee8993e93c2b2a61c737fbb8c83e260514600ded6fdc0deb4fa"
+      },
+      "expected": {
+        "commitment": true,
+        "beacon": true,
+        "timingAttested": true,
+        "consistency": true,
+        "hands": [
+          { "number": 1, "status": "failed", "notAttestedReasons": [], "issues": ["pull_mismatch"] },
+          { "number": 2, "status": "verified", "notAttestedReasons": [], "issues": [] },
+          { "number": 3, "status": "verified", "notAttestedReasons": [], "issues": [] },
+          { "number": 4, "status": "verified", "notAttestedReasons": [], "issues": [] }
+        ]
+      }
+    },
+    {
+      "name": "a recorded Fantasyland pull for a seat that was not in Fantasyland",
+      "proof": {
+        "format": "fair-deal-proof",
+        "formatVersion": 1,
+        "algorithm": "pineapple-deck-v1",
+        "drandChainHash": "52db9ba70e0cc0f6eaf7803dd07447a1f5477735fd3f661792ba94600c84e971",
+        "matchId": "test-match-A",
+        "roundId": "test-round-A",
+        "viewerSeat": 0,
+        "commitment": "467d2f910f8a46cb63cef705709263513447678f96a23945e3d4682b95302069",
+        "drandRound": 34425000,
+        "commitmentReceivedAt": "2026-11-30T22:39:19.800Z",
+        "drandLatestRoundAtReceipt": 34424998,
+        "serverSeed": "e5e567ddee55a4eb7aeff1989bc0c4e61499a884df718ecec2fc0b5bba51f348",
+        "hands": [
+          {
+            "number": 1,
+            "handId": "test-hand-A1",
+            "status": "derived",
+            "context": {
+              "seats": 2,
+              "buttonSeat": 1,
+              "core": "pineapple",
+              "deckMode": "standard52",
+              "fantasylandCardsBySeat": { "0": null, "1": null }
+            },
+            "ownPulls": [
+              {
+                "kind": "fantasyland",
+                "cards": ["2c", "2s", "3c", "4h", "5d", "5h", "7c", "7d", "9h", "Ac", "As", "Qs", "Td", "Th"]
+              }
+            ],
+            "opponentFinalBoards": {
+              "1": {
+                "top": ["3c", "Th", "Kd"],
+                "middle": ["Qh", "6c", "8d", "8c", "2s"],
+                "bottom": ["4c", "7c", "6s", "5d", "Jc"]
+              }
+            }
+          },
+          {
+            "number": 2,
+            "handId": "test-hand-A2",
+            "status": "derived",
+            "context": {
+              "seats": 2,
+              "buttonSeat": 0,
+              "core": "pineapple",
+              "deckMode": "standard52",
+              "fantasylandCardsBySeat": { "0": 14, "1": null }
+            },
+            "ownPulls": [
+              {
+                "kind": "fantasyland",
+                "cards": ["2c", "2s", "3c", "4h", "5d", "5h", "7c", "7d", "9h", "Ac", "As", "Qs", "Td", "Th"]
+              }
+            ],
+            "opponentFinalBoards": {
+              "1": {
+                "top": ["7s", "Jh", "4c"],
+                "middle": ["3d", "Qh", "9s", "9c", "Qd"],
+                "bottom": ["8s", "Tc", "Qc", "Jd", "Js"]
+              }
+            }
+          },
+          {
+            "number": 3,
+            "handId": "test-hand-A3",
+            "status": "derived",
+            "context": {
+              "seats": 2,
+              "buttonSeat": 1,
+              "core": "pineapple",
+              "deckMode": "standard52",
+              "fantasylandCardsBySeat": { "0": 15, "1": 14 }
+            },
+            "ownPulls": [
+              {
+                "kind": "fantasyland",
+                "cards": ["2h", "3s", "4s", "5c", "5h", "5s", "6d", "6s", "7h", "8c", "Jc", "Js", "Qd", "Th", "Ts"]
+              }
+            ],
+            "opponentFinalBoards": {
+              "1": {
+                "top": ["9c", "4d", "As"],
+                "middle": ["Kh", "2d", "7s", "Tc", "Qh"],
+                "bottom": ["8d", "7d", "Ks", "3d", "Ah"]
+              }
+            }
+          },
+          {
+            "number": 4,
+            "handId": "test-hand-A4",
+            "status": "derived",
+            "context": {
+              "seats": 2,
+              "buttonSeat": 0,
+              "core": "pineapple",
+              "deckMode": "standard52",
+              "fantasylandCardsBySeat": { "0": null, "1": 16 }
+            },
+            "ownPulls": [
+              { "kind": "street", "street": 1, "cards": ["2s", "3s", "4h", "7h", "Kd"] },
+              { "kind": "street", "street": 2, "cards": ["2d", "9s", "Th"] },
+              { "kind": "street", "street": 3, "cards": ["8c", "8d", "Kc"] },
+              { "kind": "street", "street": 4, "cards": ["3h", "5s", "6s"] },
+              { "kind": "street", "street": 5, "cards": ["2h", "4c", "Ad"] }
+            ],
+            "opponentFinalBoards": {
+              "1": {
+                "top": ["Kh", "Jc", "9d"],
+                "middle": ["6d", "5c", "8s", "6c", "7s"],
+                "bottom": ["3c", "5d", "4d", "5h", "Ts"]
+              }
+            }
+          }
+        ]
+      },
+      "beacon": {
+        "round": 34425000,
+        "signature": "90b03df461f6e8e78828833051d83771523cfc239cea0bb46fc363bc1f5d4e1b328a8972623d43e2de5ca9b9e80d5a44",
+        "randomness": "b5aad3a59d649ee8993e93c2b2a61c737fbb8c83e260514600ded6fdc0deb4fa"
+      },
+      "expected": {
+        "commitment": true,
+        "beacon": true,
+        "timingAttested": true,
+        "consistency": true,
+        "hands": [
+          { "number": 1, "status": "failed", "notAttestedReasons": [], "issues": ["pull_mismatch"] },
+          { "number": 2, "status": "verified", "notAttestedReasons": [], "issues": [] },
+          { "number": 3, "status": "verified", "notAttestedReasons": [], "issues": [] },
+          { "number": 4, "status": "verified", "notAttestedReasons": [], "issues": [] }
+        ]
+      }
+    },
+    {
+      "name": "an opponent board holds a card allocated to another seat",
+      "proof": {
+        "format": "fair-deal-proof",
+        "formatVersion": 1,
+        "algorithm": "pineapple-deck-v1",
+        "drandChainHash": "52db9ba70e0cc0f6eaf7803dd07447a1f5477735fd3f661792ba94600c84e971",
+        "matchId": "test-match-A",
+        "roundId": "test-round-A",
+        "viewerSeat": 0,
+        "commitment": "467d2f910f8a46cb63cef705709263513447678f96a23945e3d4682b95302069",
+        "drandRound": 34425000,
+        "commitmentReceivedAt": "2026-11-30T22:39:19.800Z",
+        "drandLatestRoundAtReceipt": 34424998,
+        "serverSeed": "e5e567ddee55a4eb7aeff1989bc0c4e61499a884df718ecec2fc0b5bba51f348",
+        "hands": [
+          {
+            "number": 1,
+            "handId": "test-hand-A1",
+            "status": "derived",
+            "context": {
+              "seats": 2,
+              "buttonSeat": 1,
+              "core": "pineapple",
+              "deckMode": "standard52",
+              "fantasylandCardsBySeat": { "0": null, "1": null }
+            },
+            "ownPulls": [
+              { "kind": "street", "street": 1, "cards": ["4d", "6h", "7h", "Ac", "As"] },
+              { "kind": "street", "street": 2, "cards": ["3h", "4s", "7d"] },
+              { "kind": "street", "street": 3, "cards": ["2h", "5h", "Qc"] },
+              { "kind": "street", "street": 4, "cards": ["5c", "7s", "Qd"] },
+              { "kind": "street", "street": 5, "cards": ["8h", "Ah", "Ts"] }
+            ],
+            "opponentFinalBoards": {
+              "1": {
+                "top": ["3c", "Th", "Kd"],
+                "middle": ["Qh", "6c", "8d", "8c", "2s"],
+                "bottom": ["4c", "7c", "6s", "5d", "Jc"]
+              }
+            }
+          },
+          {
+            "number": 2,
+            "handId": "test-hand-A2",
+            "status": "derived",
+            "context": {
+              "seats": 2,
+              "buttonSeat": 0,
+              "core": "pineapple",
+              "deckMode": "standard52",
+              "fantasylandCardsBySeat": { "0": 14, "1": null }
+            },
+            "ownPulls": [
+              {
+                "kind": "fantasyland",
+                "cards": ["2c", "2s", "3c", "4h", "5d", "5h", "7c", "7d", "9h", "Ac", "As", "Qs", "Td", "Th"]
+              }
+            ],
+            "opponentFinalBoards": {
+              "1": {
+                "top": ["7s", "Jh", "4c"],
+                "middle": ["3d", "Qh", "9s", "9c", "Qd"],
+                "bottom": ["8s", "Tc", "Qc", "Jd", "Js"]
+              }
+            }
+          },
+          {
+            "number": 3,
+            "handId": "test-hand-A3",
+            "status": "derived",
+            "context": {
+              "seats": 2,
+              "buttonSeat": 1,
+              "core": "pineapple",
+              "deckMode": "standard52",
+              "fantasylandCardsBySeat": { "0": 15, "1": 14 }
+            },
+            "ownPulls": [
+              {
+                "kind": "fantasyland",
+                "cards": ["2h", "3s", "4s", "5c", "5h", "5s", "6d", "6s", "7h", "8c", "Jc", "Js", "Qd", "Th", "Ts"]
+              }
+            ],
+            "opponentFinalBoards": {
+              "1": {
+                "top": ["9c", "4d", "As"],
+                "middle": ["Kh", "2d", "7s", "Tc", "Qh"],
+                "bottom": ["8d", "7d", "Ks", "3d", "2h"]
+              }
+            }
+          },
+          {
+            "number": 4,
+            "handId": "test-hand-A4",
+            "status": "derived",
+            "context": {
+              "seats": 2,
+              "buttonSeat": 0,
+              "core": "pineapple",
+              "deckMode": "standard52",
+              "fantasylandCardsBySeat": { "0": null, "1": 16 }
+            },
+            "ownPulls": [
+              { "kind": "street", "street": 1, "cards": ["2s", "3s", "4h", "7h", "Kd"] },
+              { "kind": "street", "street": 2, "cards": ["2d", "9s", "Th"] },
+              { "kind": "street", "street": 3, "cards": ["8c", "8d", "Kc"] },
+              { "kind": "street", "street": 4, "cards": ["3h", "5s", "6s"] },
+              { "kind": "street", "street": 5, "cards": ["2h", "4c", "Ad"] }
+            ],
+            "opponentFinalBoards": {
+              "1": {
+                "top": ["Kh", "Jc", "9d"],
+                "middle": ["6d", "5c", "8s", "6c", "7s"],
+                "bottom": ["3c", "5d", "4d", "5h", "Ts"]
+              }
+            }
+          }
+        ]
+      },
+      "beacon": {
+        "round": 34425000,
+        "signature": "90b03df461f6e8e78828833051d83771523cfc239cea0bb46fc363bc1f5d4e1b328a8972623d43e2de5ca9b9e80d5a44",
+        "randomness": "b5aad3a59d649ee8993e93c2b2a61c737fbb8c83e260514600ded6fdc0deb4fa"
+      },
+      "expected": {
+        "commitment": true,
+        "beacon": true,
+        "timingAttested": true,
+        "consistency": true,
+        "hands": [
+          { "number": 1, "status": "verified", "notAttestedReasons": [], "issues": [] },
+          { "number": 2, "status": "verified", "notAttestedReasons": [], "issues": [] },
+          {
+            "number": 3,
+            "status": "failed",
+            "notAttestedReasons": [],
+            "issues": ["board_cards_not_allocated"]
+          },
+          { "number": 4, "status": "verified", "notAttestedReasons": [], "issues": [] }
+        ]
+      }
+    },
+    {
+      "name": "context that cannot be dealt",
+      "proof": {
+        "format": "fair-deal-proof",
+        "formatVersion": 1,
+        "algorithm": "pineapple-deck-v1",
+        "drandChainHash": "52db9ba70e0cc0f6eaf7803dd07447a1f5477735fd3f661792ba94600c84e971",
+        "matchId": "test-match-A",
+        "roundId": "test-round-A",
+        "viewerSeat": 0,
+        "commitment": "467d2f910f8a46cb63cef705709263513447678f96a23945e3d4682b95302069",
+        "drandRound": 34425000,
+        "commitmentReceivedAt": "2026-11-30T22:39:19.800Z",
+        "drandLatestRoundAtReceipt": 34424998,
+        "serverSeed": "e5e567ddee55a4eb7aeff1989bc0c4e61499a884df718ecec2fc0b5bba51f348",
+        "hands": [
+          {
+            "number": 1,
+            "handId": "test-hand-A1",
+            "status": "derived",
+            "context": {
+              "seats": 2,
+              "buttonSeat": 1,
+              "core": "pineapple",
+              "deckMode": "standard52",
+              "fantasylandCardsBySeat": { "0": null, "1": null }
+            },
+            "ownPulls": [
+              { "kind": "street", "street": 1, "cards": ["4d", "6h", "7h", "Ac", "As"] },
+              { "kind": "street", "street": 2, "cards": ["3h", "4s", "7d"] },
+              { "kind": "street", "street": 3, "cards": ["2h", "5h", "Qc"] },
+              { "kind": "street", "street": 4, "cards": ["5c", "7s", "Qd"] },
+              { "kind": "street", "street": 5, "cards": ["8h", "Ah", "Ts"] }
+            ],
+            "opponentFinalBoards": {
+              "1": {
+                "top": ["3c", "Th", "Kd"],
+                "middle": ["Qh", "6c", "8d", "8c", "2s"],
+                "bottom": ["4c", "7c", "6s", "5d", "Jc"]
+              }
+            }
+          },
+          {
+            "number": 2,
+            "handId": "test-hand-A2",
+            "status": "derived",
+            "context": {
+              "seats": 2,
+              "buttonSeat": 0,
+              "core": "pineapple",
+              "deckMode": "standard52",
+              "fantasylandCardsBySeat": { "0": 14, "1": null }
+            },
+            "ownPulls": [
+              {
+                "kind": "fantasyland",
+                "cards": ["2c", "2s", "3c", "4h", "5d", "5h", "7c", "7d", "9h", "Ac", "As", "Qs", "Td", "Th"]
+              }
+            ],
+            "opponentFinalBoards": {
+              "1": {
+                "top": ["7s", "Jh", "4c"],
+                "middle": ["3d", "Qh", "9s", "9c", "Qd"],
+                "bottom": ["8s", "Tc", "Qc", "Jd", "Js"]
+              }
+            }
+          },
+          {
+            "number": 3,
+            "handId": "test-hand-A3",
+            "status": "derived",
+            "context": {
+              "seats": 2,
+              "buttonSeat": 1,
+              "core": "pineapple",
+              "deckMode": "standard52",
+              "fantasylandCardsBySeat": { "0": 15, "1": 14 }
+            },
+            "ownPulls": [
+              {
+                "kind": "fantasyland",
+                "cards": ["2h", "3s", "4s", "5c", "5h", "5s", "6d", "6s", "7h", "8c", "Jc", "Js", "Qd", "Th", "Ts"]
+              }
+            ],
+            "opponentFinalBoards": {
+              "1": {
+                "top": ["9c", "4d", "As"],
+                "middle": ["Kh", "2d", "7s", "Tc", "Qh"],
+                "bottom": ["8d", "7d", "Ks", "3d", "Ah"]
+              }
+            }
+          },
+          {
+            "number": 4,
+            "handId": "test-hand-A4",
+            "status": "derived",
+            "context": {
+              "seats": 2,
+              "buttonSeat": 2,
+              "core": "pineapple",
+              "deckMode": "standard52",
+              "fantasylandCardsBySeat": { "0": null, "1": 16 }
+            },
+            "ownPulls": [
+              { "kind": "street", "street": 1, "cards": ["2s", "3s", "4h", "7h", "Kd"] },
+              { "kind": "street", "street": 2, "cards": ["2d", "9s", "Th"] },
+              { "kind": "street", "street": 3, "cards": ["8c", "8d", "Kc"] },
+              { "kind": "street", "street": 4, "cards": ["3h", "5s", "6s"] },
+              { "kind": "street", "street": 5, "cards": ["2h", "4c", "Ad"] }
+            ],
+            "opponentFinalBoards": {
+              "1": {
+                "top": ["Kh", "Jc", "9d"],
+                "middle": ["6d", "5c", "8s", "6c", "7s"],
+                "bottom": ["3c", "5d", "4d", "5h", "Ts"]
+              }
+            }
+          }
+        ]
+      },
+      "beacon": {
+        "round": 34425000,
+        "signature": "90b03df461f6e8e78828833051d83771523cfc239cea0bb46fc363bc1f5d4e1b328a8972623d43e2de5ca9b9e80d5a44",
+        "randomness": "b5aad3a59d649ee8993e93c2b2a61c737fbb8c83e260514600ded6fdc0deb4fa"
+      },
+      "expected": {
+        "commitment": true,
+        "beacon": true,
+        "timingAttested": true,
+        "consistency": true,
+        "hands": [
+          { "number": 1, "status": "verified", "notAttestedReasons": [], "issues": [] },
+          { "number": 2, "status": "verified", "notAttestedReasons": [], "issues": [] },
+          { "number": 3, "status": "verified", "notAttestedReasons": [], "issues": [] },
+          {
+            "number": 4,
+            "status": "failed",
+            "notAttestedReasons": [],
+            "issues": ["invalid_context"]
+          }
+        ]
+      }
+    },
+    {
+      "name": "hand numbers with a gap",
+      "proof": {
+        "format": "fair-deal-proof",
+        "formatVersion": 1,
+        "algorithm": "pineapple-deck-v1",
+        "drandChainHash": "52db9ba70e0cc0f6eaf7803dd07447a1f5477735fd3f661792ba94600c84e971",
+        "matchId": "test-match-A",
+        "roundId": "test-round-A",
+        "viewerSeat": 0,
+        "commitment": "467d2f910f8a46cb63cef705709263513447678f96a23945e3d4682b95302069",
+        "drandRound": 34425000,
+        "commitmentReceivedAt": "2026-11-30T22:39:19.800Z",
+        "drandLatestRoundAtReceipt": 34424998,
+        "serverSeed": "e5e567ddee55a4eb7aeff1989bc0c4e61499a884df718ecec2fc0b5bba51f348",
+        "hands": [
+          {
+            "number": 1,
+            "handId": "test-hand-A1",
+            "status": "derived",
+            "context": {
+              "seats": 2,
+              "buttonSeat": 1,
+              "core": "pineapple",
+              "deckMode": "standard52",
+              "fantasylandCardsBySeat": { "0": null, "1": null }
+            },
+            "ownPulls": [
+              { "kind": "street", "street": 1, "cards": ["4d", "6h", "7h", "Ac", "As"] },
+              { "kind": "street", "street": 2, "cards": ["3h", "4s", "7d"] },
+              { "kind": "street", "street": 3, "cards": ["2h", "5h", "Qc"] },
+              { "kind": "street", "street": 4, "cards": ["5c", "7s", "Qd"] },
+              { "kind": "street", "street": 5, "cards": ["8h", "Ah", "Ts"] }
+            ],
+            "opponentFinalBoards": {
+              "1": {
+                "top": ["3c", "Th", "Kd"],
+                "middle": ["Qh", "6c", "8d", "8c", "2s"],
+                "bottom": ["4c", "7c", "6s", "5d", "Jc"]
+              }
+            }
+          },
+          {
+            "number": 2,
+            "handId": "test-hand-A2",
+            "status": "derived",
+            "context": {
+              "seats": 2,
+              "buttonSeat": 0,
+              "core": "pineapple",
+              "deckMode": "standard52",
+              "fantasylandCardsBySeat": { "0": 14, "1": null }
+            },
+            "ownPulls": [
+              {
+                "kind": "fantasyland",
+                "cards": ["2c", "2s", "3c", "4h", "5d", "5h", "7c", "7d", "9h", "Ac", "As", "Qs", "Td", "Th"]
+              }
+            ],
+            "opponentFinalBoards": {
+              "1": {
+                "top": ["7s", "Jh", "4c"],
+                "middle": ["3d", "Qh", "9s", "9c", "Qd"],
+                "bottom": ["8s", "Tc", "Qc", "Jd", "Js"]
+              }
+            }
+          },
+          {
+            "number": 4,
+            "handId": "test-hand-A4",
+            "status": "derived",
+            "context": {
+              "seats": 2,
+              "buttonSeat": 0,
+              "core": "pineapple",
+              "deckMode": "standard52",
+              "fantasylandCardsBySeat": { "0": null, "1": 16 }
+            },
+            "ownPulls": [
+              { "kind": "street", "street": 1, "cards": ["2s", "3s", "4h", "7h", "Kd"] },
+              { "kind": "street", "street": 2, "cards": ["2d", "9s", "Th"] },
+              { "kind": "street", "street": 3, "cards": ["8c", "8d", "Kc"] },
+              { "kind": "street", "street": 4, "cards": ["3h", "5s", "6s"] },
+              { "kind": "street", "street": 5, "cards": ["2h", "4c", "Ad"] }
+            ],
+            "opponentFinalBoards": {
+              "1": {
+                "top": ["Kh", "Jc", "9d"],
+                "middle": ["6d", "5c", "8s", "6c", "7s"],
+                "bottom": ["3c", "5d", "4d", "5h", "Ts"]
+              }
+            }
+          }
+        ]
+      },
+      "beacon": {
+        "round": 34425000,
+        "signature": "90b03df461f6e8e78828833051d83771523cfc239cea0bb46fc363bc1f5d4e1b328a8972623d43e2de5ca9b9e80d5a44",
+        "randomness": "b5aad3a59d649ee8993e93c2b2a61c737fbb8c83e260514600ded6fdc0deb4fa"
+      },
+      "expected": {
+        "commitment": true,
+        "beacon": true,
+        "timingAttested": true,
+        "consistency": false,
+        "hands": [
+          { "number": 1, "status": "failed", "notAttestedReasons": [], "issues": [] },
+          { "number": 2, "status": "failed", "notAttestedReasons": [], "issues": [] },
+          { "number": 4, "status": "failed", "notAttestedReasons": [], "issues": [] }
+        ]
+      }
+    },
+    {
+      "name": "commitment received when the drand round was published",
+      "proof": {
+        "format": "fair-deal-proof",
+        "formatVersion": 1,
+        "algorithm": "pineapple-deck-v1",
+        "drandChainHash": "52db9ba70e0cc0f6eaf7803dd07447a1f5477735fd3f661792ba94600c84e971",
+        "matchId": "test-match-A",
+        "roundId": "test-round-A",
+        "viewerSeat": 0,
+        "commitment": "467d2f910f8a46cb63cef705709263513447678f96a23945e3d4682b95302069",
+        "drandRound": 34425000,
+        "commitmentReceivedAt": "2026-11-30T22:39:24.000Z",
+        "drandLatestRoundAtReceipt": 34424998,
+        "serverSeed": "e5e567ddee55a4eb7aeff1989bc0c4e61499a884df718ecec2fc0b5bba51f348",
+        "hands": [
+          {
+            "number": 1,
+            "handId": "test-hand-A1",
+            "status": "derived",
+            "context": {
+              "seats": 2,
+              "buttonSeat": 1,
+              "core": "pineapple",
+              "deckMode": "standard52",
+              "fantasylandCardsBySeat": { "0": null, "1": null }
+            },
+            "ownPulls": [
+              { "kind": "street", "street": 1, "cards": ["4d", "6h", "7h", "Ac", "As"] },
+              { "kind": "street", "street": 2, "cards": ["3h", "4s", "7d"] },
+              { "kind": "street", "street": 3, "cards": ["2h", "5h", "Qc"] },
+              { "kind": "street", "street": 4, "cards": ["5c", "7s", "Qd"] },
+              { "kind": "street", "street": 5, "cards": ["8h", "Ah", "Ts"] }
+            ],
+            "opponentFinalBoards": {
+              "1": {
+                "top": ["3c", "Th", "Kd"],
+                "middle": ["Qh", "6c", "8d", "8c", "2s"],
+                "bottom": ["4c", "7c", "6s", "5d", "Jc"]
+              }
+            }
+          },
+          {
+            "number": 2,
+            "handId": "test-hand-A2",
+            "status": "derived",
+            "context": {
+              "seats": 2,
+              "buttonSeat": 0,
+              "core": "pineapple",
+              "deckMode": "standard52",
+              "fantasylandCardsBySeat": { "0": 14, "1": null }
+            },
+            "ownPulls": [
+              {
+                "kind": "fantasyland",
+                "cards": ["2c", "2s", "3c", "4h", "5d", "5h", "7c", "7d", "9h", "Ac", "As", "Qs", "Td", "Th"]
+              }
+            ],
+            "opponentFinalBoards": {
+              "1": {
+                "top": ["7s", "Jh", "4c"],
+                "middle": ["3d", "Qh", "9s", "9c", "Qd"],
+                "bottom": ["8s", "Tc", "Qc", "Jd", "Js"]
+              }
+            }
+          },
+          {
+            "number": 3,
+            "handId": "test-hand-A3",
+            "status": "derived",
+            "context": {
+              "seats": 2,
+              "buttonSeat": 1,
+              "core": "pineapple",
+              "deckMode": "standard52",
+              "fantasylandCardsBySeat": { "0": 15, "1": 14 }
+            },
+            "ownPulls": [
+              {
+                "kind": "fantasyland",
+                "cards": ["2h", "3s", "4s", "5c", "5h", "5s", "6d", "6s", "7h", "8c", "Jc", "Js", "Qd", "Th", "Ts"]
+              }
+            ],
+            "opponentFinalBoards": {
+              "1": {
+                "top": ["9c", "4d", "As"],
+                "middle": ["Kh", "2d", "7s", "Tc", "Qh"],
+                "bottom": ["8d", "7d", "Ks", "3d", "Ah"]
+              }
+            }
+          },
+          {
+            "number": 4,
+            "handId": "test-hand-A4",
+            "status": "derived",
+            "context": {
+              "seats": 2,
+              "buttonSeat": 0,
+              "core": "pineapple",
+              "deckMode": "standard52",
+              "fantasylandCardsBySeat": { "0": null, "1": 16 }
+            },
+            "ownPulls": [
+              { "kind": "street", "street": 1, "cards": ["2s", "3s", "4h", "7h", "Kd"] },
+              { "kind": "street", "street": 2, "cards": ["2d", "9s", "Th"] },
+              { "kind": "street", "street": 3, "cards": ["8c", "8d", "Kc"] },
+              { "kind": "street", "street": 4, "cards": ["3h", "5s", "6s"] },
+              { "kind": "street", "street": 5, "cards": ["2h", "4c", "Ad"] }
+            ],
+            "opponentFinalBoards": {
+              "1": {
+                "top": ["Kh", "Jc", "9d"],
+                "middle": ["6d", "5c", "8s", "6c", "7s"],
+                "bottom": ["3c", "5d", "4d", "5h", "Ts"]
+              }
+            }
+          }
+        ]
+      },
+      "beacon": {
+        "round": 34425000,
+        "signature": "90b03df461f6e8e78828833051d83771523cfc239cea0bb46fc363bc1f5d4e1b328a8972623d43e2de5ca9b9e80d5a44",
+        "randomness": "b5aad3a59d649ee8993e93c2b2a61c737fbb8c83e260514600ded6fdc0deb4fa"
+      },
+      "expected": {
+        "commitment": true,
+        "beacon": true,
+        "timingAttested": false,
+        "consistency": true,
+        "hands": [
+          {
+            "number": 1,
+            "status": "not_attested",
+            "notAttestedReasons": ["timing_not_attested"],
+            "issues": []
+          },
+          {
+            "number": 2,
+            "status": "not_attested",
+            "notAttestedReasons": ["timing_not_attested"],
+            "issues": []
+          },
+          {
+            "number": 3,
+            "status": "not_attested",
+            "notAttestedReasons": ["timing_not_attested"],
+            "issues": []
+          },
+          {
+            "number": 4,
+            "status": "not_attested",
+            "notAttestedReasons": ["timing_not_attested"],
+            "issues": []
+          }
+        ]
+      }
+    },
+    {
+      "name": "relay already had the drand round at receipt",
+      "proof": {
+        "format": "fair-deal-proof",
+        "formatVersion": 1,
+        "algorithm": "pineapple-deck-v1",
+        "drandChainHash": "52db9ba70e0cc0f6eaf7803dd07447a1f5477735fd3f661792ba94600c84e971",
+        "matchId": "test-match-A",
+        "roundId": "test-round-A",
+        "viewerSeat": 0,
+        "commitment": "467d2f910f8a46cb63cef705709263513447678f96a23945e3d4682b95302069",
+        "drandRound": 34425000,
+        "commitmentReceivedAt": "2026-11-30T22:39:19.800Z",
+        "drandLatestRoundAtReceipt": 34425000,
+        "serverSeed": "e5e567ddee55a4eb7aeff1989bc0c4e61499a884df718ecec2fc0b5bba51f348",
+        "hands": [
+          {
+            "number": 1,
+            "handId": "test-hand-A1",
+            "status": "derived",
+            "context": {
+              "seats": 2,
+              "buttonSeat": 1,
+              "core": "pineapple",
+              "deckMode": "standard52",
+              "fantasylandCardsBySeat": { "0": null, "1": null }
+            },
+            "ownPulls": [
+              { "kind": "street", "street": 1, "cards": ["4d", "6h", "7h", "Ac", "As"] },
+              { "kind": "street", "street": 2, "cards": ["3h", "4s", "7d"] },
+              { "kind": "street", "street": 3, "cards": ["2h", "5h", "Qc"] },
+              { "kind": "street", "street": 4, "cards": ["5c", "7s", "Qd"] },
+              { "kind": "street", "street": 5, "cards": ["8h", "Ah", "Ts"] }
+            ],
+            "opponentFinalBoards": {
+              "1": {
+                "top": ["3c", "Th", "Kd"],
+                "middle": ["Qh", "6c", "8d", "8c", "2s"],
+                "bottom": ["4c", "7c", "6s", "5d", "Jc"]
+              }
+            }
+          },
+          {
+            "number": 2,
+            "handId": "test-hand-A2",
+            "status": "derived",
+            "context": {
+              "seats": 2,
+              "buttonSeat": 0,
+              "core": "pineapple",
+              "deckMode": "standard52",
+              "fantasylandCardsBySeat": { "0": 14, "1": null }
+            },
+            "ownPulls": [
+              {
+                "kind": "fantasyland",
+                "cards": ["2c", "2s", "3c", "4h", "5d", "5h", "7c", "7d", "9h", "Ac", "As", "Qs", "Td", "Th"]
+              }
+            ],
+            "opponentFinalBoards": {
+              "1": {
+                "top": ["7s", "Jh", "4c"],
+                "middle": ["3d", "Qh", "9s", "9c", "Qd"],
+                "bottom": ["8s", "Tc", "Qc", "Jd", "Js"]
+              }
+            }
+          },
+          {
+            "number": 3,
+            "handId": "test-hand-A3",
+            "status": "derived",
+            "context": {
+              "seats": 2,
+              "buttonSeat": 1,
+              "core": "pineapple",
+              "deckMode": "standard52",
+              "fantasylandCardsBySeat": { "0": 15, "1": 14 }
+            },
+            "ownPulls": [
+              {
+                "kind": "fantasyland",
+                "cards": ["2h", "3s", "4s", "5c", "5h", "5s", "6d", "6s", "7h", "8c", "Jc", "Js", "Qd", "Th", "Ts"]
+              }
+            ],
+            "opponentFinalBoards": {
+              "1": {
+                "top": ["9c", "4d", "As"],
+                "middle": ["Kh", "2d", "7s", "Tc", "Qh"],
+                "bottom": ["8d", "7d", "Ks", "3d", "Ah"]
+              }
+            }
+          },
+          {
+            "number": 4,
+            "handId": "test-hand-A4",
+            "status": "derived",
+            "context": {
+              "seats": 2,
+              "buttonSeat": 0,
+              "core": "pineapple",
+              "deckMode": "standard52",
+              "fantasylandCardsBySeat": { "0": null, "1": 16 }
+            },
+            "ownPulls": [
+              { "kind": "street", "street": 1, "cards": ["2s", "3s", "4h", "7h", "Kd"] },
+              { "kind": "street", "street": 2, "cards": ["2d", "9s", "Th"] },
+              { "kind": "street", "street": 3, "cards": ["8c", "8d", "Kc"] },
+              { "kind": "street", "street": 4, "cards": ["3h", "5s", "6s"] },
+              { "kind": "street", "street": 5, "cards": ["2h", "4c", "Ad"] }
+            ],
+            "opponentFinalBoards": {
+              "1": {
+                "top": ["Kh", "Jc", "9d"],
+                "middle": ["6d", "5c", "8s", "6c", "7s"],
+                "bottom": ["3c", "5d", "4d", "5h", "Ts"]
+              }
+            }
+          }
+        ]
+      },
+      "beacon": {
+        "round": 34425000,
+        "signature": "90b03df461f6e8e78828833051d83771523cfc239cea0bb46fc363bc1f5d4e1b328a8972623d43e2de5ca9b9e80d5a44",
+        "randomness": "b5aad3a59d649ee8993e93c2b2a61c737fbb8c83e260514600ded6fdc0deb4fa"
+      },
+      "expected": {
+        "commitment": true,
+        "beacon": true,
+        "timingAttested": false,
+        "consistency": true,
+        "hands": [
+          {
+            "number": 1,
+            "status": "not_attested",
+            "notAttestedReasons": ["timing_not_attested"],
+            "issues": []
+          },
+          {
+            "number": 2,
+            "status": "not_attested",
+            "notAttestedReasons": ["timing_not_attested"],
+            "issues": []
+          },
+          {
+            "number": 3,
+            "status": "not_attested",
+            "notAttestedReasons": ["timing_not_attested"],
+            "issues": []
+          },
+          {
+            "number": 4,
+            "status": "not_attested",
+            "notAttestedReasons": ["timing_not_attested"],
+            "issues": []
+          }
+        ]
+      }
+    },
+    {
+      "name": "no receipt time",
+      "proof": {
+        "format": "fair-deal-proof",
+        "formatVersion": 1,
+        "algorithm": "pineapple-deck-v1",
+        "drandChainHash": "52db9ba70e0cc0f6eaf7803dd07447a1f5477735fd3f661792ba94600c84e971",
+        "matchId": "test-match-A",
+        "roundId": "test-round-A",
+        "viewerSeat": 0,
+        "commitment": "467d2f910f8a46cb63cef705709263513447678f96a23945e3d4682b95302069",
+        "drandRound": 34425000,
+        "commitmentReceivedAt": null,
+        "drandLatestRoundAtReceipt": null,
+        "serverSeed": "e5e567ddee55a4eb7aeff1989bc0c4e61499a884df718ecec2fc0b5bba51f348",
+        "hands": [
+          {
+            "number": 1,
+            "handId": "test-hand-A1",
+            "status": "derived",
+            "context": {
+              "seats": 2,
+              "buttonSeat": 1,
+              "core": "pineapple",
+              "deckMode": "standard52",
+              "fantasylandCardsBySeat": { "0": null, "1": null }
+            },
+            "ownPulls": [
+              { "kind": "street", "street": 1, "cards": ["4d", "6h", "7h", "Ac", "As"] },
+              { "kind": "street", "street": 2, "cards": ["3h", "4s", "7d"] },
+              { "kind": "street", "street": 3, "cards": ["2h", "5h", "Qc"] },
+              { "kind": "street", "street": 4, "cards": ["5c", "7s", "Qd"] },
+              { "kind": "street", "street": 5, "cards": ["8h", "Ah", "Ts"] }
+            ],
+            "opponentFinalBoards": {
+              "1": {
+                "top": ["3c", "Th", "Kd"],
+                "middle": ["Qh", "6c", "8d", "8c", "2s"],
+                "bottom": ["4c", "7c", "6s", "5d", "Jc"]
+              }
+            }
+          },
+          {
+            "number": 2,
+            "handId": "test-hand-A2",
+            "status": "derived",
+            "context": {
+              "seats": 2,
+              "buttonSeat": 0,
+              "core": "pineapple",
+              "deckMode": "standard52",
+              "fantasylandCardsBySeat": { "0": 14, "1": null }
+            },
+            "ownPulls": [
+              {
+                "kind": "fantasyland",
+                "cards": ["2c", "2s", "3c", "4h", "5d", "5h", "7c", "7d", "9h", "Ac", "As", "Qs", "Td", "Th"]
+              }
+            ],
+            "opponentFinalBoards": {
+              "1": {
+                "top": ["7s", "Jh", "4c"],
+                "middle": ["3d", "Qh", "9s", "9c", "Qd"],
+                "bottom": ["8s", "Tc", "Qc", "Jd", "Js"]
+              }
+            }
+          },
+          {
+            "number": 3,
+            "handId": "test-hand-A3",
+            "status": "derived",
+            "context": {
+              "seats": 2,
+              "buttonSeat": 1,
+              "core": "pineapple",
+              "deckMode": "standard52",
+              "fantasylandCardsBySeat": { "0": 15, "1": 14 }
+            },
+            "ownPulls": [
+              {
+                "kind": "fantasyland",
+                "cards": ["2h", "3s", "4s", "5c", "5h", "5s", "6d", "6s", "7h", "8c", "Jc", "Js", "Qd", "Th", "Ts"]
+              }
+            ],
+            "opponentFinalBoards": {
+              "1": {
+                "top": ["9c", "4d", "As"],
+                "middle": ["Kh", "2d", "7s", "Tc", "Qh"],
+                "bottom": ["8d", "7d", "Ks", "3d", "Ah"]
+              }
+            }
+          },
+          {
+            "number": 4,
+            "handId": "test-hand-A4",
+            "status": "derived",
+            "context": {
+              "seats": 2,
+              "buttonSeat": 0,
+              "core": "pineapple",
+              "deckMode": "standard52",
+              "fantasylandCardsBySeat": { "0": null, "1": 16 }
+            },
+            "ownPulls": [
+              { "kind": "street", "street": 1, "cards": ["2s", "3s", "4h", "7h", "Kd"] },
+              { "kind": "street", "street": 2, "cards": ["2d", "9s", "Th"] },
+              { "kind": "street", "street": 3, "cards": ["8c", "8d", "Kc"] },
+              { "kind": "street", "street": 4, "cards": ["3h", "5s", "6s"] },
+              { "kind": "street", "street": 5, "cards": ["2h", "4c", "Ad"] }
+            ],
+            "opponentFinalBoards": {
+              "1": {
+                "top": ["Kh", "Jc", "9d"],
+                "middle": ["6d", "5c", "8s", "6c", "7s"],
+                "bottom": ["3c", "5d", "4d", "5h", "Ts"]
+              }
+            }
+          }
+        ]
+      },
+      "beacon": {
+        "round": 34425000,
+        "signature": "90b03df461f6e8e78828833051d83771523cfc239cea0bb46fc363bc1f5d4e1b328a8972623d43e2de5ca9b9e80d5a44",
+        "randomness": "b5aad3a59d649ee8993e93c2b2a61c737fbb8c83e260514600ded6fdc0deb4fa"
+      },
+      "expected": {
+        "commitment": true,
+        "beacon": true,
+        "timingAttested": false,
+        "consistency": true,
+        "hands": [
+          {
+            "number": 1,
+            "status": "not_attested",
+            "notAttestedReasons": ["timing_not_attested"],
+            "issues": []
+          },
+          {
+            "number": 2,
+            "status": "not_attested",
+            "notAttestedReasons": ["timing_not_attested"],
+            "issues": []
+          },
+          {
+            "number": 3,
+            "status": "not_attested",
+            "notAttestedReasons": ["timing_not_attested"],
+            "issues": []
+          },
+          {
+            "number": 4,
+            "status": "not_attested",
+            "notAttestedReasons": ["timing_not_attested"],
+            "issues": []
+          }
+        ]
+      }
+    },
+    {
+      "name": "no relay returned the beacon",
+      "proof": {
+        "format": "fair-deal-proof",
+        "formatVersion": 1,
+        "algorithm": "pineapple-deck-v1",
+        "drandChainHash": "52db9ba70e0cc0f6eaf7803dd07447a1f5477735fd3f661792ba94600c84e971",
+        "matchId": "test-match-A",
+        "roundId": "test-round-A",
+        "viewerSeat": 0,
+        "commitment": "467d2f910f8a46cb63cef705709263513447678f96a23945e3d4682b95302069",
+        "drandRound": 34425000,
+        "commitmentReceivedAt": "2026-11-30T22:39:19.800Z",
+        "drandLatestRoundAtReceipt": 34424998,
+        "serverSeed": "e5e567ddee55a4eb7aeff1989bc0c4e61499a884df718ecec2fc0b5bba51f348",
+        "hands": [
+          {
+            "number": 1,
+            "handId": "test-hand-A1",
+            "status": "derived",
+            "context": {
+              "seats": 2,
+              "buttonSeat": 1,
+              "core": "pineapple",
+              "deckMode": "standard52",
+              "fantasylandCardsBySeat": { "0": null, "1": null }
+            },
+            "ownPulls": [
+              { "kind": "street", "street": 1, "cards": ["4d", "6h", "7h", "Ac", "As"] },
+              { "kind": "street", "street": 2, "cards": ["3h", "4s", "7d"] },
+              { "kind": "street", "street": 3, "cards": ["2h", "5h", "Qc"] },
+              { "kind": "street", "street": 4, "cards": ["5c", "7s", "Qd"] },
+              { "kind": "street", "street": 5, "cards": ["8h", "Ah", "Ts"] }
+            ],
+            "opponentFinalBoards": {
+              "1": {
+                "top": ["3c", "Th", "Kd"],
+                "middle": ["Qh", "6c", "8d", "8c", "2s"],
+                "bottom": ["4c", "7c", "6s", "5d", "Jc"]
+              }
+            }
+          },
+          {
+            "number": 2,
+            "handId": "test-hand-A2",
+            "status": "derived",
+            "context": {
+              "seats": 2,
+              "buttonSeat": 0,
+              "core": "pineapple",
+              "deckMode": "standard52",
+              "fantasylandCardsBySeat": { "0": 14, "1": null }
+            },
+            "ownPulls": [
+              {
+                "kind": "fantasyland",
+                "cards": ["2c", "2s", "3c", "4h", "5d", "5h", "7c", "7d", "9h", "Ac", "As", "Qs", "Td", "Th"]
+              }
+            ],
+            "opponentFinalBoards": {
+              "1": {
+                "top": ["7s", "Jh", "4c"],
+                "middle": ["3d", "Qh", "9s", "9c", "Qd"],
+                "bottom": ["8s", "Tc", "Qc", "Jd", "Js"]
+              }
+            }
+          },
+          {
+            "number": 3,
+            "handId": "test-hand-A3",
+            "status": "derived",
+            "context": {
+              "seats": 2,
+              "buttonSeat": 1,
+              "core": "pineapple",
+              "deckMode": "standard52",
+              "fantasylandCardsBySeat": { "0": 15, "1": 14 }
+            },
+            "ownPulls": [
+              {
+                "kind": "fantasyland",
+                "cards": ["2h", "3s", "4s", "5c", "5h", "5s", "6d", "6s", "7h", "8c", "Jc", "Js", "Qd", "Th", "Ts"]
+              }
+            ],
+            "opponentFinalBoards": {
+              "1": {
+                "top": ["9c", "4d", "As"],
+                "middle": ["Kh", "2d", "7s", "Tc", "Qh"],
+                "bottom": ["8d", "7d", "Ks", "3d", "Ah"]
+              }
+            }
+          },
+          {
+            "number": 4,
+            "handId": "test-hand-A4",
+            "status": "derived",
+            "context": {
+              "seats": 2,
+              "buttonSeat": 0,
+              "core": "pineapple",
+              "deckMode": "standard52",
+              "fantasylandCardsBySeat": { "0": null, "1": 16 }
+            },
+            "ownPulls": [
+              { "kind": "street", "street": 1, "cards": ["2s", "3s", "4h", "7h", "Kd"] },
+              { "kind": "street", "street": 2, "cards": ["2d", "9s", "Th"] },
+              { "kind": "street", "street": 3, "cards": ["8c", "8d", "Kc"] },
+              { "kind": "street", "street": 4, "cards": ["3h", "5s", "6s"] },
+              { "kind": "street", "street": 5, "cards": ["2h", "4c", "Ad"] }
+            ],
+            "opponentFinalBoards": {
+              "1": {
+                "top": ["Kh", "Jc", "9d"],
+                "middle": ["6d", "5c", "8s", "6c", "7s"],
+                "bottom": ["3c", "5d", "4d", "5h", "Ts"]
+              }
+            }
+          }
+        ]
+      },
+      "beacon": null,
+      "expected": {
+        "commitment": true,
+        "beacon": false,
+        "timingAttested": true,
+        "consistency": true,
+        "hands": [
+          {
+            "number": 1,
+            "status": "not_attested",
+            "notAttestedReasons": ["beacon_unavailable"],
+            "issues": []
+          },
+          {
+            "number": 2,
+            "status": "not_attested",
+            "notAttestedReasons": ["beacon_unavailable"],
+            "issues": []
+          },
+          {
+            "number": 3,
+            "status": "not_attested",
+            "notAttestedReasons": ["beacon_unavailable"],
+            "issues": []
+          },
+          {
+            "number": 4,
+            "status": "not_attested",
+            "notAttestedReasons": ["beacon_unavailable"],
+            "issues": []
+          }
+        ]
+      }
+    },
+    {
+      "name": "beacon signature for another round",
+      "proof": {
+        "format": "fair-deal-proof",
+        "formatVersion": 1,
+        "algorithm": "pineapple-deck-v1",
+        "drandChainHash": "52db9ba70e0cc0f6eaf7803dd07447a1f5477735fd3f661792ba94600c84e971",
+        "matchId": "test-match-A",
+        "roundId": "test-round-A",
+        "viewerSeat": 0,
+        "commitment": "467d2f910f8a46cb63cef705709263513447678f96a23945e3d4682b95302069",
+        "drandRound": 34425000,
+        "commitmentReceivedAt": "2026-11-30T22:39:19.800Z",
+        "drandLatestRoundAtReceipt": 34424998,
+        "serverSeed": "e5e567ddee55a4eb7aeff1989bc0c4e61499a884df718ecec2fc0b5bba51f348",
+        "hands": [
+          {
+            "number": 1,
+            "handId": "test-hand-A1",
+            "status": "derived",
+            "context": {
+              "seats": 2,
+              "buttonSeat": 1,
+              "core": "pineapple",
+              "deckMode": "standard52",
+              "fantasylandCardsBySeat": { "0": null, "1": null }
+            },
+            "ownPulls": [
+              { "kind": "street", "street": 1, "cards": ["4d", "6h", "7h", "Ac", "As"] },
+              { "kind": "street", "street": 2, "cards": ["3h", "4s", "7d"] },
+              { "kind": "street", "street": 3, "cards": ["2h", "5h", "Qc"] },
+              { "kind": "street", "street": 4, "cards": ["5c", "7s", "Qd"] },
+              { "kind": "street", "street": 5, "cards": ["8h", "Ah", "Ts"] }
+            ],
+            "opponentFinalBoards": {
+              "1": {
+                "top": ["3c", "Th", "Kd"],
+                "middle": ["Qh", "6c", "8d", "8c", "2s"],
+                "bottom": ["4c", "7c", "6s", "5d", "Jc"]
+              }
+            }
+          },
+          {
+            "number": 2,
+            "handId": "test-hand-A2",
+            "status": "derived",
+            "context": {
+              "seats": 2,
+              "buttonSeat": 0,
+              "core": "pineapple",
+              "deckMode": "standard52",
+              "fantasylandCardsBySeat": { "0": 14, "1": null }
+            },
+            "ownPulls": [
+              {
+                "kind": "fantasyland",
+                "cards": ["2c", "2s", "3c", "4h", "5d", "5h", "7c", "7d", "9h", "Ac", "As", "Qs", "Td", "Th"]
+              }
+            ],
+            "opponentFinalBoards": {
+              "1": {
+                "top": ["7s", "Jh", "4c"],
+                "middle": ["3d", "Qh", "9s", "9c", "Qd"],
+                "bottom": ["8s", "Tc", "Qc", "Jd", "Js"]
+              }
+            }
+          },
+          {
+            "number": 3,
+            "handId": "test-hand-A3",
+            "status": "derived",
+            "context": {
+              "seats": 2,
+              "buttonSeat": 1,
+              "core": "pineapple",
+              "deckMode": "standard52",
+              "fantasylandCardsBySeat": { "0": 15, "1": 14 }
+            },
+            "ownPulls": [
+              {
+                "kind": "fantasyland",
+                "cards": ["2h", "3s", "4s", "5c", "5h", "5s", "6d", "6s", "7h", "8c", "Jc", "Js", "Qd", "Th", "Ts"]
+              }
+            ],
+            "opponentFinalBoards": {
+              "1": {
+                "top": ["9c", "4d", "As"],
+                "middle": ["Kh", "2d", "7s", "Tc", "Qh"],
+                "bottom": ["8d", "7d", "Ks", "3d", "Ah"]
+              }
+            }
+          },
+          {
+            "number": 4,
+            "handId": "test-hand-A4",
+            "status": "derived",
+            "context": {
+              "seats": 2,
+              "buttonSeat": 0,
+              "core": "pineapple",
+              "deckMode": "standard52",
+              "fantasylandCardsBySeat": { "0": null, "1": 16 }
+            },
+            "ownPulls": [
+              { "kind": "street", "street": 1, "cards": ["2s", "3s", "4h", "7h", "Kd"] },
+              { "kind": "street", "street": 2, "cards": ["2d", "9s", "Th"] },
+              { "kind": "street", "street": 3, "cards": ["8c", "8d", "Kc"] },
+              { "kind": "street", "street": 4, "cards": ["3h", "5s", "6s"] },
+              { "kind": "street", "street": 5, "cards": ["2h", "4c", "Ad"] }
+            ],
+            "opponentFinalBoards": {
+              "1": {
+                "top": ["Kh", "Jc", "9d"],
+                "middle": ["6d", "5c", "8s", "6c", "7s"],
+                "bottom": ["3c", "5d", "4d", "5h", "Ts"]
+              }
+            }
+          }
+        ]
+      },
+      "beacon": {
+        "round": 34425000,
+        "signature": "b9cf41187932c025908eeae97e47aa010d6986ebd3c7aa050f7cf9c653484aaf078ca8e2c6cd0dbc5a93a09c6e7d6a65"
+      },
+      "expected": {
+        "commitment": true,
+        "beacon": false,
+        "timingAttested": true,
+        "consistency": true,
+        "hands": [
+          {
+            "number": 1,
+            "status": "not_attested",
+            "notAttestedReasons": ["beacon_unavailable"],
+            "issues": []
+          },
+          {
+            "number": 2,
+            "status": "not_attested",
+            "notAttestedReasons": ["beacon_unavailable"],
+            "issues": []
+          },
+          {
+            "number": 3,
+            "status": "not_attested",
+            "notAttestedReasons": ["beacon_unavailable"],
+            "issues": []
+          },
+          {
+            "number": 4,
+            "status": "not_attested",
+            "notAttestedReasons": ["beacon_unavailable"],
+            "issues": []
+          }
+        ]
+      }
+    },
+    {
+      "name": "a hand missing from the journal",
+      "proof": {
+        "format": "fair-deal-proof",
+        "formatVersion": 1,
+        "algorithm": "pineapple-deck-v1",
+        "drandChainHash": "52db9ba70e0cc0f6eaf7803dd07447a1f5477735fd3f661792ba94600c84e971",
+        "matchId": "test-match-A",
+        "roundId": "test-round-A",
+        "viewerSeat": 0,
+        "commitment": "467d2f910f8a46cb63cef705709263513447678f96a23945e3d4682b95302069",
+        "drandRound": 34425000,
+        "commitmentReceivedAt": "2026-11-30T22:39:19.800Z",
+        "drandLatestRoundAtReceipt": 34424998,
+        "serverSeed": "e5e567ddee55a4eb7aeff1989bc0c4e61499a884df718ecec2fc0b5bba51f348",
+        "hands": [
+          {
+            "number": 1,
+            "handId": "test-hand-A1",
+            "status": "derived",
+            "context": {
+              "seats": 2,
+              "buttonSeat": 1,
+              "core": "pineapple",
+              "deckMode": "standard52",
+              "fantasylandCardsBySeat": { "0": null, "1": null }
+            },
+            "ownPulls": [
+              { "kind": "street", "street": 1, "cards": ["4d", "6h", "7h", "Ac", "As"] },
+              { "kind": "street", "street": 2, "cards": ["3h", "4s", "7d"] },
+              { "kind": "street", "street": 3, "cards": ["2h", "5h", "Qc"] },
+              { "kind": "street", "street": 4, "cards": ["5c", "7s", "Qd"] },
+              { "kind": "street", "street": 5, "cards": ["8h", "Ah", "Ts"] }
+            ],
+            "opponentFinalBoards": {
+              "1": {
+                "top": ["3c", "Th", "Kd"],
+                "middle": ["Qh", "6c", "8d", "8c", "2s"],
+                "bottom": ["4c", "7c", "6s", "5d", "Jc"]
+              }
+            }
+          },
+          {
+            "number": 2,
+            "handId": "test-hand-A2",
+            "status": "derived",
+            "context": {
+              "seats": 2,
+              "buttonSeat": 0,
+              "core": "pineapple",
+              "deckMode": "standard52",
+              "fantasylandCardsBySeat": { "0": 14, "1": null }
+            },
+            "ownPulls": null,
+            "opponentFinalBoards": {
+              "1": {
+                "top": ["7s", "Jh", "4c"],
+                "middle": ["3d", "Qh", "9s", "9c", "Qd"],
+                "bottom": ["8s", "Tc", "Qc", "Jd", "Js"]
+              }
+            }
+          },
+          {
+            "number": 3,
+            "handId": "test-hand-A3",
+            "status": "derived",
+            "context": {
+              "seats": 2,
+              "buttonSeat": 1,
+              "core": "pineapple",
+              "deckMode": "standard52",
+              "fantasylandCardsBySeat": { "0": 15, "1": 14 }
+            },
+            "ownPulls": [
+              {
+                "kind": "fantasyland",
+                "cards": ["2h", "3s", "4s", "5c", "5h", "5s", "6d", "6s", "7h", "8c", "Jc", "Js", "Qd", "Th", "Ts"]
+              }
+            ],
+            "opponentFinalBoards": {
+              "1": {
+                "top": ["9c", "4d", "As"],
+                "middle": ["Kh", "2d", "7s", "Tc", "Qh"],
+                "bottom": ["8d", "7d", "Ks", "3d", "Ah"]
+              }
+            }
+          },
+          {
+            "number": 4,
+            "handId": "test-hand-A4",
+            "status": "derived",
+            "context": {
+              "seats": 2,
+              "buttonSeat": 0,
+              "core": "pineapple",
+              "deckMode": "standard52",
+              "fantasylandCardsBySeat": { "0": null, "1": 16 }
+            },
+            "ownPulls": [
+              { "kind": "street", "street": 1, "cards": ["2s", "3s", "4h", "7h", "Kd"] },
+              { "kind": "street", "street": 2, "cards": ["2d", "9s", "Th"] },
+              { "kind": "street", "street": 3, "cards": ["8c", "8d", "Kc"] },
+              { "kind": "street", "street": 4, "cards": ["3h", "5s", "6s"] },
+              { "kind": "street", "street": 5, "cards": ["2h", "4c", "Ad"] }
+            ],
+            "opponentFinalBoards": {
+              "1": {
+                "top": ["Kh", "Jc", "9d"],
+                "middle": ["6d", "5c", "8s", "6c", "7s"],
+                "bottom": ["3c", "5d", "4d", "5h", "Ts"]
+              }
+            }
+          }
+        ]
+      },
+      "beacon": {
+        "round": 34425000,
+        "signature": "90b03df461f6e8e78828833051d83771523cfc239cea0bb46fc363bc1f5d4e1b328a8972623d43e2de5ca9b9e80d5a44",
+        "randomness": "b5aad3a59d649ee8993e93c2b2a61c737fbb8c83e260514600ded6fdc0deb4fa"
+      },
+      "expected": {
+        "commitment": true,
+        "beacon": true,
+        "timingAttested": true,
+        "consistency": true,
+        "hands": [
+          { "number": 1, "status": "verified", "notAttestedReasons": [], "issues": [] },
+          {
+            "number": 2,
+            "status": "not_attested",
+            "notAttestedReasons": ["not_in_journal"],
+            "issues": []
+          },
+          { "number": 3, "status": "verified", "notAttestedReasons": [], "issues": [] },
+          { "number": 4, "status": "verified", "notAttestedReasons": [], "issues": [] }
+        ]
+      }
+    },
+    {
+      "name": "a hand voided by test tooling",
+      "proof": {
+        "format": "fair-deal-proof",
+        "formatVersion": 1,
+        "algorithm": "pineapple-deck-v1",
+        "drandChainHash": "52db9ba70e0cc0f6eaf7803dd07447a1f5477735fd3f661792ba94600c84e971",
+        "matchId": "test-match-A",
+        "roundId": "test-round-A",
+        "viewerSeat": 0,
+        "commitment": "467d2f910f8a46cb63cef705709263513447678f96a23945e3d4682b95302069",
+        "drandRound": 34425000,
+        "commitmentReceivedAt": "2026-11-30T22:39:19.800Z",
+        "drandLatestRoundAtReceipt": 34424998,
+        "serverSeed": "e5e567ddee55a4eb7aeff1989bc0c4e61499a884df718ecec2fc0b5bba51f348",
+        "hands": [
+          {
+            "number": 1,
+            "handId": "test-hand-A1",
+            "status": "derived",
+            "context": {
+              "seats": 2,
+              "buttonSeat": 1,
+              "core": "pineapple",
+              "deckMode": "standard52",
+              "fantasylandCardsBySeat": { "0": null, "1": null }
+            },
+            "ownPulls": [
+              { "kind": "street", "street": 1, "cards": ["4d", "6h", "7h", "Ac", "As"] },
+              { "kind": "street", "street": 2, "cards": ["3h", "4s", "7d"] },
+              { "kind": "street", "street": 3, "cards": ["2h", "5h", "Qc"] },
+              { "kind": "street", "street": 4, "cards": ["5c", "7s", "Qd"] },
+              { "kind": "street", "street": 5, "cards": ["8h", "Ah", "Ts"] }
+            ],
+            "opponentFinalBoards": {
+              "1": {
+                "top": ["3c", "Th", "Kd"],
+                "middle": ["Qh", "6c", "8d", "8c", "2s"],
+                "bottom": ["4c", "7c", "6s", "5d", "Jc"]
+              }
+            }
+          },
+          {
+            "number": 2,
+            "handId": "test-hand-A2",
+            "status": "derived",
+            "context": {
+              "seats": 2,
+              "buttonSeat": 0,
+              "core": "pineapple",
+              "deckMode": "standard52",
+              "fantasylandCardsBySeat": { "0": 14, "1": null }
+            },
+            "ownPulls": [
+              {
+                "kind": "fantasyland",
+                "cards": ["2c", "2s", "3c", "4h", "5d", "5h", "7c", "7d", "9h", "Ac", "As", "Qs", "Td", "Th"]
+              }
+            ],
+            "opponentFinalBoards": {
+              "1": {
+                "top": ["7s", "Jh", "4c"],
+                "middle": ["3d", "Qh", "9s", "9c", "Qd"],
+                "bottom": ["8s", "Tc", "Qc", "Jd", "Js"]
+              }
+            }
+          },
+          {
+            "number": 3,
+            "handId": "test-hand-A3",
+            "status": "derived",
+            "context": {
+              "seats": 2,
+              "buttonSeat": 1,
+              "core": "pineapple",
+              "deckMode": "standard52",
+              "fantasylandCardsBySeat": { "0": 15, "1": 14 }
+            },
+            "ownPulls": [
+              {
+                "kind": "fantasyland",
+                "cards": ["2h", "3s", "4s", "5c", "5h", "5s", "6d", "6s", "7h", "8c", "Jc", "Js", "Qd", "Th", "Ts"]
+              }
+            ],
+            "opponentFinalBoards": {
+              "1": {
+                "top": ["9c", "4d", "As"],
+                "middle": ["Kh", "2d", "7s", "Tc", "Qh"],
+                "bottom": ["8d", "7d", "Ks", "3d", "Ah"]
+              }
+            }
+          },
+          {
+            "number": 4,
+            "handId": "test-hand-A4",
+            "status": "void",
+            "context": {
+              "seats": 2,
+              "buttonSeat": 0,
+              "core": "pineapple",
+              "deckMode": "standard52",
+              "fantasylandCardsBySeat": { "0": null, "1": 16 }
+            },
+            "ownPulls": [
+              { "kind": "street", "street": 1, "cards": ["2s", "3s", "4h", "7h", "Kd"] },
+              { "kind": "street", "street": 2, "cards": ["2d", "9s", "Th"] },
+              { "kind": "street", "street": 3, "cards": ["8c", "8d", "Kc"] },
+              { "kind": "street", "street": 4, "cards": ["3h", "5s", "6s"] },
+              { "kind": "street", "street": 5, "cards": ["2h", "4c", "Ad"] }
+            ],
+            "opponentFinalBoards": {
+              "1": {
+                "top": ["Kh", "Jc", "9d"],
+                "middle": ["6d", "5c", "8s", "6c", "7s"],
+                "bottom": ["3c", "5d", "4d", "5h", "Ts"]
+              }
+            }
+          }
+        ]
+      },
+      "beacon": {
+        "round": 34425000,
+        "signature": "90b03df461f6e8e78828833051d83771523cfc239cea0bb46fc363bc1f5d4e1b328a8972623d43e2de5ca9b9e80d5a44",
+        "randomness": "b5aad3a59d649ee8993e93c2b2a61c737fbb8c83e260514600ded6fdc0deb4fa"
+      },
+      "expected": {
+        "commitment": true,
+        "beacon": true,
+        "timingAttested": true,
+        "consistency": true,
+        "hands": [
+          { "number": 1, "status": "verified", "notAttestedReasons": [], "issues": [] },
+          { "number": 2, "status": "verified", "notAttestedReasons": [], "issues": [] },
+          { "number": 3, "status": "verified", "notAttestedReasons": [], "issues": [] },
+          { "number": 4, "status": "not_applicable", "notAttestedReasons": [], "issues": [] }
+        ]
+      }
+    },
+    {
+      "name": "a round cancelled before its first deal",
+      "proof": {
+        "format": "fair-deal-proof",
+        "formatVersion": 1,
+        "algorithm": "pineapple-deck-v1",
+        "drandChainHash": "52db9ba70e0cc0f6eaf7803dd07447a1f5477735fd3f661792ba94600c84e971",
+        "matchId": "test-match-A",
+        "roundId": "test-round-A",
+        "viewerSeat": 0,
+        "commitment": "467d2f910f8a46cb63cef705709263513447678f96a23945e3d4682b95302069",
+        "drandRound": 34425000,
+        "commitmentReceivedAt": "2026-11-30T22:39:19.800Z",
+        "drandLatestRoundAtReceipt": 34424998,
+        "serverSeed": "e5e567ddee55a4eb7aeff1989bc0c4e61499a884df718ecec2fc0b5bba51f348",
+        "hands": [
+          {
+            "number": 1,
+            "handId": "test-hand-A1",
+            "status": "awaiting_beacon",
+            "context": {
+              "seats": 2,
+              "buttonSeat": 1,
+              "core": "pineapple",
+              "deckMode": "standard52",
+              "fantasylandCardsBySeat": { "0": null, "1": null }
+            },
+            "ownPulls": [],
+            "opponentFinalBoards": {}
+          }
+        ]
+      },
+      "beacon": {
+        "round": 34425000,
+        "signature": "90b03df461f6e8e78828833051d83771523cfc239cea0bb46fc363bc1f5d4e1b328a8972623d43e2de5ca9b9e80d5a44",
+        "randomness": "b5aad3a59d649ee8993e93c2b2a61c737fbb8c83e260514600ded6fdc0deb4fa"
+      },
+      "expected": {
+        "commitment": true,
+        "beacon": true,
+        "timingAttested": true,
+        "consistency": true,
+        "hands": [{ "number": 1, "status": "not_applicable", "notAttestedReasons": [], "issues": [] }]
+      }
+    }
+  ],
+  "malformed": [
+    {
+      "name": "unknown format version",
+      "proof": {
+        "format": "fair-deal-proof",
+        "formatVersion": 2,
+        "algorithm": "pineapple-deck-v1",
+        "drandChainHash": "52db9ba70e0cc0f6eaf7803dd07447a1f5477735fd3f661792ba94600c84e971",
+        "matchId": "test-match-A",
+        "roundId": "test-round-A",
+        "viewerSeat": 0,
+        "commitment": "467d2f910f8a46cb63cef705709263513447678f96a23945e3d4682b95302069",
+        "drandRound": 34425000,
+        "commitmentReceivedAt": "2026-11-30T22:39:19.800Z",
+        "drandLatestRoundAtReceipt": 34424998,
+        "serverSeed": "e5e567ddee55a4eb7aeff1989bc0c4e61499a884df718ecec2fc0b5bba51f348",
+        "hands": [
+          {
+            "number": 1,
+            "handId": "test-hand-A1",
+            "status": "derived",
+            "context": {
+              "seats": 2,
+              "buttonSeat": 1,
+              "core": "pineapple",
+              "deckMode": "standard52",
+              "fantasylandCardsBySeat": { "0": null, "1": null }
+            },
+            "ownPulls": [
+              { "kind": "street", "street": 1, "cards": ["4d", "6h", "7h", "Ac", "As"] },
+              { "kind": "street", "street": 2, "cards": ["3h", "4s", "7d"] },
+              { "kind": "street", "street": 3, "cards": ["2h", "5h", "Qc"] },
+              { "kind": "street", "street": 4, "cards": ["5c", "7s", "Qd"] },
+              { "kind": "street", "street": 5, "cards": ["8h", "Ah", "Ts"] }
+            ],
+            "opponentFinalBoards": {
+              "1": {
+                "top": ["3c", "Th", "Kd"],
+                "middle": ["Qh", "6c", "8d", "8c", "2s"],
+                "bottom": ["4c", "7c", "6s", "5d", "Jc"]
+              }
+            }
+          },
+          {
+            "number": 2,
+            "handId": "test-hand-A2",
+            "status": "derived",
+            "context": {
+              "seats": 2,
+              "buttonSeat": 0,
+              "core": "pineapple",
+              "deckMode": "standard52",
+              "fantasylandCardsBySeat": { "0": 14, "1": null }
+            },
+            "ownPulls": [
+              {
+                "kind": "fantasyland",
+                "cards": ["2c", "2s", "3c", "4h", "5d", "5h", "7c", "7d", "9h", "Ac", "As", "Qs", "Td", "Th"]
+              }
+            ],
+            "opponentFinalBoards": {
+              "1": {
+                "top": ["7s", "Jh", "4c"],
+                "middle": ["3d", "Qh", "9s", "9c", "Qd"],
+                "bottom": ["8s", "Tc", "Qc", "Jd", "Js"]
+              }
+            }
+          },
+          {
+            "number": 3,
+            "handId": "test-hand-A3",
+            "status": "derived",
+            "context": {
+              "seats": 2,
+              "buttonSeat": 1,
+              "core": "pineapple",
+              "deckMode": "standard52",
+              "fantasylandCardsBySeat": { "0": 15, "1": 14 }
+            },
+            "ownPulls": [
+              {
+                "kind": "fantasyland",
+                "cards": ["2h", "3s", "4s", "5c", "5h", "5s", "6d", "6s", "7h", "8c", "Jc", "Js", "Qd", "Th", "Ts"]
+              }
+            ],
+            "opponentFinalBoards": {
+              "1": {
+                "top": ["9c", "4d", "As"],
+                "middle": ["Kh", "2d", "7s", "Tc", "Qh"],
+                "bottom": ["8d", "7d", "Ks", "3d", "Ah"]
+              }
+            }
+          },
+          {
+            "number": 4,
+            "handId": "test-hand-A4",
+            "status": "derived",
+            "context": {
+              "seats": 2,
+              "buttonSeat": 0,
+              "core": "pineapple",
+              "deckMode": "standard52",
+              "fantasylandCardsBySeat": { "0": null, "1": 16 }
+            },
+            "ownPulls": [
+              { "kind": "street", "street": 1, "cards": ["2s", "3s", "4h", "7h", "Kd"] },
+              { "kind": "street", "street": 2, "cards": ["2d", "9s", "Th"] },
+              { "kind": "street", "street": 3, "cards": ["8c", "8d", "Kc"] },
+              { "kind": "street", "street": 4, "cards": ["3h", "5s", "6s"] },
+              { "kind": "street", "street": 5, "cards": ["2h", "4c", "Ad"] }
+            ],
+            "opponentFinalBoards": {
+              "1": {
+                "top": ["Kh", "Jc", "9d"],
+                "middle": ["6d", "5c", "8s", "6c", "7s"],
+                "bottom": ["3c", "5d", "4d", "5h", "Ts"]
+              }
+            }
+          }
+        ]
+      },
+      "errorPath": "$.formatVersion"
+    },
+    {
+      "name": "another drand chain",
+      "proof": {
+        "format": "fair-deal-proof",
+        "formatVersion": 1,
+        "algorithm": "pineapple-deck-v1",
+        "drandChainHash": "0000000000000000000000000000000000000000000000000000000000000000",
+        "matchId": "test-match-A",
+        "roundId": "test-round-A",
+        "viewerSeat": 0,
+        "commitment": "467d2f910f8a46cb63cef705709263513447678f96a23945e3d4682b95302069",
+        "drandRound": 34425000,
+        "commitmentReceivedAt": "2026-11-30T22:39:19.800Z",
+        "drandLatestRoundAtReceipt": 34424998,
+        "serverSeed": "e5e567ddee55a4eb7aeff1989bc0c4e61499a884df718ecec2fc0b5bba51f348",
+        "hands": [
+          {
+            "number": 1,
+            "handId": "test-hand-A1",
+            "status": "derived",
+            "context": {
+              "seats": 2,
+              "buttonSeat": 1,
+              "core": "pineapple",
+              "deckMode": "standard52",
+              "fantasylandCardsBySeat": { "0": null, "1": null }
+            },
+            "ownPulls": [
+              { "kind": "street", "street": 1, "cards": ["4d", "6h", "7h", "Ac", "As"] },
+              { "kind": "street", "street": 2, "cards": ["3h", "4s", "7d"] },
+              { "kind": "street", "street": 3, "cards": ["2h", "5h", "Qc"] },
+              { "kind": "street", "street": 4, "cards": ["5c", "7s", "Qd"] },
+              { "kind": "street", "street": 5, "cards": ["8h", "Ah", "Ts"] }
+            ],
+            "opponentFinalBoards": {
+              "1": {
+                "top": ["3c", "Th", "Kd"],
+                "middle": ["Qh", "6c", "8d", "8c", "2s"],
+                "bottom": ["4c", "7c", "6s", "5d", "Jc"]
+              }
+            }
+          },
+          {
+            "number": 2,
+            "handId": "test-hand-A2",
+            "status": "derived",
+            "context": {
+              "seats": 2,
+              "buttonSeat": 0,
+              "core": "pineapple",
+              "deckMode": "standard52",
+              "fantasylandCardsBySeat": { "0": 14, "1": null }
+            },
+            "ownPulls": [
+              {
+                "kind": "fantasyland",
+                "cards": ["2c", "2s", "3c", "4h", "5d", "5h", "7c", "7d", "9h", "Ac", "As", "Qs", "Td", "Th"]
+              }
+            ],
+            "opponentFinalBoards": {
+              "1": {
+                "top": ["7s", "Jh", "4c"],
+                "middle": ["3d", "Qh", "9s", "9c", "Qd"],
+                "bottom": ["8s", "Tc", "Qc", "Jd", "Js"]
+              }
+            }
+          },
+          {
+            "number": 3,
+            "handId": "test-hand-A3",
+            "status": "derived",
+            "context": {
+              "seats": 2,
+              "buttonSeat": 1,
+              "core": "pineapple",
+              "deckMode": "standard52",
+              "fantasylandCardsBySeat": { "0": 15, "1": 14 }
+            },
+            "ownPulls": [
+              {
+                "kind": "fantasyland",
+                "cards": ["2h", "3s", "4s", "5c", "5h", "5s", "6d", "6s", "7h", "8c", "Jc", "Js", "Qd", "Th", "Ts"]
+              }
+            ],
+            "opponentFinalBoards": {
+              "1": {
+                "top": ["9c", "4d", "As"],
+                "middle": ["Kh", "2d", "7s", "Tc", "Qh"],
+                "bottom": ["8d", "7d", "Ks", "3d", "Ah"]
+              }
+            }
+          },
+          {
+            "number": 4,
+            "handId": "test-hand-A4",
+            "status": "derived",
+            "context": {
+              "seats": 2,
+              "buttonSeat": 0,
+              "core": "pineapple",
+              "deckMode": "standard52",
+              "fantasylandCardsBySeat": { "0": null, "1": 16 }
+            },
+            "ownPulls": [
+              { "kind": "street", "street": 1, "cards": ["2s", "3s", "4h", "7h", "Kd"] },
+              { "kind": "street", "street": 2, "cards": ["2d", "9s", "Th"] },
+              { "kind": "street", "street": 3, "cards": ["8c", "8d", "Kc"] },
+              { "kind": "street", "street": 4, "cards": ["3h", "5s", "6s"] },
+              { "kind": "street", "street": 5, "cards": ["2h", "4c", "Ad"] }
+            ],
+            "opponentFinalBoards": {
+              "1": {
+                "top": ["Kh", "Jc", "9d"],
+                "middle": ["6d", "5c", "8s", "6c", "7s"],
+                "bottom": ["3c", "5d", "4d", "5h", "Ts"]
+              }
+            }
+          }
+        ]
+      },
+      "errorPath": "$.drandChainHash"
+    },
+    {
+      "name": "uppercase hex commitment",
+      "proof": {
+        "format": "fair-deal-proof",
+        "formatVersion": 1,
+        "algorithm": "pineapple-deck-v1",
+        "drandChainHash": "52db9ba70e0cc0f6eaf7803dd07447a1f5477735fd3f661792ba94600c84e971",
+        "matchId": "test-match-A",
+        "roundId": "test-round-A",
+        "viewerSeat": 0,
+        "commitment": "467D2F910F8A46CB63CEF705709263513447678F96A23945E3D4682B95302069",
+        "drandRound": 34425000,
+        "commitmentReceivedAt": "2026-11-30T22:39:19.800Z",
+        "drandLatestRoundAtReceipt": 34424998,
+        "serverSeed": "e5e567ddee55a4eb7aeff1989bc0c4e61499a884df718ecec2fc0b5bba51f348",
+        "hands": [
+          {
+            "number": 1,
+            "handId": "test-hand-A1",
+            "status": "derived",
+            "context": {
+              "seats": 2,
+              "buttonSeat": 1,
+              "core": "pineapple",
+              "deckMode": "standard52",
+              "fantasylandCardsBySeat": { "0": null, "1": null }
+            },
+            "ownPulls": [
+              { "kind": "street", "street": 1, "cards": ["4d", "6h", "7h", "Ac", "As"] },
+              { "kind": "street", "street": 2, "cards": ["3h", "4s", "7d"] },
+              { "kind": "street", "street": 3, "cards": ["2h", "5h", "Qc"] },
+              { "kind": "street", "street": 4, "cards": ["5c", "7s", "Qd"] },
+              { "kind": "street", "street": 5, "cards": ["8h", "Ah", "Ts"] }
+            ],
+            "opponentFinalBoards": {
+              "1": {
+                "top": ["3c", "Th", "Kd"],
+                "middle": ["Qh", "6c", "8d", "8c", "2s"],
+                "bottom": ["4c", "7c", "6s", "5d", "Jc"]
+              }
+            }
+          },
+          {
+            "number": 2,
+            "handId": "test-hand-A2",
+            "status": "derived",
+            "context": {
+              "seats": 2,
+              "buttonSeat": 0,
+              "core": "pineapple",
+              "deckMode": "standard52",
+              "fantasylandCardsBySeat": { "0": 14, "1": null }
+            },
+            "ownPulls": [
+              {
+                "kind": "fantasyland",
+                "cards": ["2c", "2s", "3c", "4h", "5d", "5h", "7c", "7d", "9h", "Ac", "As", "Qs", "Td", "Th"]
+              }
+            ],
+            "opponentFinalBoards": {
+              "1": {
+                "top": ["7s", "Jh", "4c"],
+                "middle": ["3d", "Qh", "9s", "9c", "Qd"],
+                "bottom": ["8s", "Tc", "Qc", "Jd", "Js"]
+              }
+            }
+          },
+          {
+            "number": 3,
+            "handId": "test-hand-A3",
+            "status": "derived",
+            "context": {
+              "seats": 2,
+              "buttonSeat": 1,
+              "core": "pineapple",
+              "deckMode": "standard52",
+              "fantasylandCardsBySeat": { "0": 15, "1": 14 }
+            },
+            "ownPulls": [
+              {
+                "kind": "fantasyland",
+                "cards": ["2h", "3s", "4s", "5c", "5h", "5s", "6d", "6s", "7h", "8c", "Jc", "Js", "Qd", "Th", "Ts"]
+              }
+            ],
+            "opponentFinalBoards": {
+              "1": {
+                "top": ["9c", "4d", "As"],
+                "middle": ["Kh", "2d", "7s", "Tc", "Qh"],
+                "bottom": ["8d", "7d", "Ks", "3d", "Ah"]
+              }
+            }
+          },
+          {
+            "number": 4,
+            "handId": "test-hand-A4",
+            "status": "derived",
+            "context": {
+              "seats": 2,
+              "buttonSeat": 0,
+              "core": "pineapple",
+              "deckMode": "standard52",
+              "fantasylandCardsBySeat": { "0": null, "1": 16 }
+            },
+            "ownPulls": [
+              { "kind": "street", "street": 1, "cards": ["2s", "3s", "4h", "7h", "Kd"] },
+              { "kind": "street", "street": 2, "cards": ["2d", "9s", "Th"] },
+              { "kind": "street", "street": 3, "cards": ["8c", "8d", "Kc"] },
+              { "kind": "street", "street": 4, "cards": ["3h", "5s", "6s"] },
+              { "kind": "street", "street": 5, "cards": ["2h", "4c", "Ad"] }
+            ],
+            "opponentFinalBoards": {
+              "1": {
+                "top": ["Kh", "Jc", "9d"],
+                "middle": ["6d", "5c", "8s", "6c", "7s"],
+                "bottom": ["3c", "5d", "4d", "5h", "Ts"]
+              }
+            }
+          }
+        ]
+      },
+      "errorPath": "$.commitment"
+    },
+    {
+      "name": "receipt time without a UTC designator",
+      "proof": {
+        "format": "fair-deal-proof",
+        "formatVersion": 1,
+        "algorithm": "pineapple-deck-v1",
+        "drandChainHash": "52db9ba70e0cc0f6eaf7803dd07447a1f5477735fd3f661792ba94600c84e971",
+        "matchId": "test-match-A",
+        "roundId": "test-round-A",
+        "viewerSeat": 0,
+        "commitment": "467d2f910f8a46cb63cef705709263513447678f96a23945e3d4682b95302069",
+        "drandRound": 34425000,
+        "commitmentReceivedAt": "2026-11-30T22:39:19.800",
+        "drandLatestRoundAtReceipt": 34424998,
+        "serverSeed": "e5e567ddee55a4eb7aeff1989bc0c4e61499a884df718ecec2fc0b5bba51f348",
+        "hands": [
+          {
+            "number": 1,
+            "handId": "test-hand-A1",
+            "status": "derived",
+            "context": {
+              "seats": 2,
+              "buttonSeat": 1,
+              "core": "pineapple",
+              "deckMode": "standard52",
+              "fantasylandCardsBySeat": { "0": null, "1": null }
+            },
+            "ownPulls": [
+              { "kind": "street", "street": 1, "cards": ["4d", "6h", "7h", "Ac", "As"] },
+              { "kind": "street", "street": 2, "cards": ["3h", "4s", "7d"] },
+              { "kind": "street", "street": 3, "cards": ["2h", "5h", "Qc"] },
+              { "kind": "street", "street": 4, "cards": ["5c", "7s", "Qd"] },
+              { "kind": "street", "street": 5, "cards": ["8h", "Ah", "Ts"] }
+            ],
+            "opponentFinalBoards": {
+              "1": {
+                "top": ["3c", "Th", "Kd"],
+                "middle": ["Qh", "6c", "8d", "8c", "2s"],
+                "bottom": ["4c", "7c", "6s", "5d", "Jc"]
+              }
+            }
+          },
+          {
+            "number": 2,
+            "handId": "test-hand-A2",
+            "status": "derived",
+            "context": {
+              "seats": 2,
+              "buttonSeat": 0,
+              "core": "pineapple",
+              "deckMode": "standard52",
+              "fantasylandCardsBySeat": { "0": 14, "1": null }
+            },
+            "ownPulls": [
+              {
+                "kind": "fantasyland",
+                "cards": ["2c", "2s", "3c", "4h", "5d", "5h", "7c", "7d", "9h", "Ac", "As", "Qs", "Td", "Th"]
+              }
+            ],
+            "opponentFinalBoards": {
+              "1": {
+                "top": ["7s", "Jh", "4c"],
+                "middle": ["3d", "Qh", "9s", "9c", "Qd"],
+                "bottom": ["8s", "Tc", "Qc", "Jd", "Js"]
+              }
+            }
+          },
+          {
+            "number": 3,
+            "handId": "test-hand-A3",
+            "status": "derived",
+            "context": {
+              "seats": 2,
+              "buttonSeat": 1,
+              "core": "pineapple",
+              "deckMode": "standard52",
+              "fantasylandCardsBySeat": { "0": 15, "1": 14 }
+            },
+            "ownPulls": [
+              {
+                "kind": "fantasyland",
+                "cards": ["2h", "3s", "4s", "5c", "5h", "5s", "6d", "6s", "7h", "8c", "Jc", "Js", "Qd", "Th", "Ts"]
+              }
+            ],
+            "opponentFinalBoards": {
+              "1": {
+                "top": ["9c", "4d", "As"],
+                "middle": ["Kh", "2d", "7s", "Tc", "Qh"],
+                "bottom": ["8d", "7d", "Ks", "3d", "Ah"]
+              }
+            }
+          },
+          {
+            "number": 4,
+            "handId": "test-hand-A4",
+            "status": "derived",
+            "context": {
+              "seats": 2,
+              "buttonSeat": 0,
+              "core": "pineapple",
+              "deckMode": "standard52",
+              "fantasylandCardsBySeat": { "0": null, "1": 16 }
+            },
+            "ownPulls": [
+              { "kind": "street", "street": 1, "cards": ["2s", "3s", "4h", "7h", "Kd"] },
+              { "kind": "street", "street": 2, "cards": ["2d", "9s", "Th"] },
+              { "kind": "street", "street": 3, "cards": ["8c", "8d", "Kc"] },
+              { "kind": "street", "street": 4, "cards": ["3h", "5s", "6s"] },
+              { "kind": "street", "street": 5, "cards": ["2h", "4c", "Ad"] }
+            ],
+            "opponentFinalBoards": {
+              "1": {
+                "top": ["Kh", "Jc", "9d"],
+                "middle": ["6d", "5c", "8s", "6c", "7s"],
+                "bottom": ["3c", "5d", "4d", "5h", "Ts"]
+              }
+            }
+          }
+        ]
+      },
+      "errorPath": "$.commitmentReceivedAt"
+    },
+    {
+      "name": "unknown pull kind",
+      "proof": {
+        "format": "fair-deal-proof",
+        "formatVersion": 1,
+        "algorithm": "pineapple-deck-v1",
+        "drandChainHash": "52db9ba70e0cc0f6eaf7803dd07447a1f5477735fd3f661792ba94600c84e971",
+        "matchId": "test-match-A",
+        "roundId": "test-round-A",
+        "viewerSeat": 0,
+        "commitment": "467d2f910f8a46cb63cef705709263513447678f96a23945e3d4682b95302069",
+        "drandRound": 34425000,
+        "commitmentReceivedAt": "2026-11-30T22:39:19.800Z",
+        "drandLatestRoundAtReceipt": 34424998,
+        "serverSeed": "e5e567ddee55a4eb7aeff1989bc0c4e61499a884df718ecec2fc0b5bba51f348",
+        "hands": [
+          {
+            "number": 1,
+            "handId": "test-hand-A1",
+            "status": "derived",
+            "context": {
+              "seats": 2,
+              "buttonSeat": 1,
+              "core": "pineapple",
+              "deckMode": "standard52",
+              "fantasylandCardsBySeat": { "0": null, "1": null }
+            },
+            "ownPulls": [
+              { "kind": "draw", "street": 1, "cards": ["4d", "6h", "7h", "Ac", "As"] },
+              { "kind": "street", "street": 2, "cards": ["3h", "4s", "7d"] },
+              { "kind": "street", "street": 3, "cards": ["2h", "5h", "Qc"] },
+              { "kind": "street", "street": 4, "cards": ["5c", "7s", "Qd"] },
+              { "kind": "street", "street": 5, "cards": ["8h", "Ah", "Ts"] }
+            ],
+            "opponentFinalBoards": {
+              "1": {
+                "top": ["3c", "Th", "Kd"],
+                "middle": ["Qh", "6c", "8d", "8c", "2s"],
+                "bottom": ["4c", "7c", "6s", "5d", "Jc"]
+              }
+            }
+          },
+          {
+            "number": 2,
+            "handId": "test-hand-A2",
+            "status": "derived",
+            "context": {
+              "seats": 2,
+              "buttonSeat": 0,
+              "core": "pineapple",
+              "deckMode": "standard52",
+              "fantasylandCardsBySeat": { "0": 14, "1": null }
+            },
+            "ownPulls": [
+              {
+                "kind": "fantasyland",
+                "cards": ["2c", "2s", "3c", "4h", "5d", "5h", "7c", "7d", "9h", "Ac", "As", "Qs", "Td", "Th"]
+              }
+            ],
+            "opponentFinalBoards": {
+              "1": {
+                "top": ["7s", "Jh", "4c"],
+                "middle": ["3d", "Qh", "9s", "9c", "Qd"],
+                "bottom": ["8s", "Tc", "Qc", "Jd", "Js"]
+              }
+            }
+          },
+          {
+            "number": 3,
+            "handId": "test-hand-A3",
+            "status": "derived",
+            "context": {
+              "seats": 2,
+              "buttonSeat": 1,
+              "core": "pineapple",
+              "deckMode": "standard52",
+              "fantasylandCardsBySeat": { "0": 15, "1": 14 }
+            },
+            "ownPulls": [
+              {
+                "kind": "fantasyland",
+                "cards": ["2h", "3s", "4s", "5c", "5h", "5s", "6d", "6s", "7h", "8c", "Jc", "Js", "Qd", "Th", "Ts"]
+              }
+            ],
+            "opponentFinalBoards": {
+              "1": {
+                "top": ["9c", "4d", "As"],
+                "middle": ["Kh", "2d", "7s", "Tc", "Qh"],
+                "bottom": ["8d", "7d", "Ks", "3d", "Ah"]
+              }
+            }
+          },
+          {
+            "number": 4,
+            "handId": "test-hand-A4",
+            "status": "derived",
+            "context": {
+              "seats": 2,
+              "buttonSeat": 0,
+              "core": "pineapple",
+              "deckMode": "standard52",
+              "fantasylandCardsBySeat": { "0": null, "1": 16 }
+            },
+            "ownPulls": [
+              { "kind": "street", "street": 1, "cards": ["2s", "3s", "4h", "7h", "Kd"] },
+              { "kind": "street", "street": 2, "cards": ["2d", "9s", "Th"] },
+              { "kind": "street", "street": 3, "cards": ["8c", "8d", "Kc"] },
+              { "kind": "street", "street": 4, "cards": ["3h", "5s", "6s"] },
+              { "kind": "street", "street": 5, "cards": ["2h", "4c", "Ad"] }
+            ],
+            "opponentFinalBoards": {
+              "1": {
+                "top": ["Kh", "Jc", "9d"],
+                "middle": ["6d", "5c", "8s", "6c", "7s"],
+                "bottom": ["3c", "5d", "4d", "5h", "Ts"]
+              }
+            }
+          }
+        ]
+      },
+      "errorPath": "$.hands[0].ownPulls[0].kind"
+    },
+    {
+      "name": "non-numeric seat key",
+      "proof": {
+        "format": "fair-deal-proof",
+        "formatVersion": 1,
+        "algorithm": "pineapple-deck-v1",
+        "drandChainHash": "52db9ba70e0cc0f6eaf7803dd07447a1f5477735fd3f661792ba94600c84e971",
+        "matchId": "test-match-A",
+        "roundId": "test-round-A",
+        "viewerSeat": 0,
+        "commitment": "467d2f910f8a46cb63cef705709263513447678f96a23945e3d4682b95302069",
+        "drandRound": 34425000,
+        "commitmentReceivedAt": "2026-11-30T22:39:19.800Z",
+        "drandLatestRoundAtReceipt": 34424998,
+        "serverSeed": "e5e567ddee55a4eb7aeff1989bc0c4e61499a884df718ecec2fc0b5bba51f348",
+        "hands": [
+          {
+            "number": 1,
+            "handId": "test-hand-A1",
+            "status": "derived",
+            "context": {
+              "seats": 2,
+              "buttonSeat": 1,
+              "core": "pineapple",
+              "deckMode": "standard52",
+              "fantasylandCardsBySeat": { "0": null, "1": null }
+            },
+            "ownPulls": [
+              { "kind": "street", "street": 1, "cards": ["4d", "6h", "7h", "Ac", "As"] },
+              { "kind": "street", "street": 2, "cards": ["3h", "4s", "7d"] },
+              { "kind": "street", "street": 3, "cards": ["2h", "5h", "Qc"] },
+              { "kind": "street", "street": 4, "cards": ["5c", "7s", "Qd"] },
+              { "kind": "street", "street": 5, "cards": ["8h", "Ah", "Ts"] }
+            ],
+            "opponentFinalBoards": {
+              "x": {
+                "top": ["3c", "Th", "Kd"],
+                "middle": ["Qh", "6c", "8d", "8c", "2s"],
+                "bottom": ["4c", "7c", "6s", "5d", "Jc"]
+              }
+            }
+          },
+          {
+            "number": 2,
+            "handId": "test-hand-A2",
+            "status": "derived",
+            "context": {
+              "seats": 2,
+              "buttonSeat": 0,
+              "core": "pineapple",
+              "deckMode": "standard52",
+              "fantasylandCardsBySeat": { "0": 14, "1": null }
+            },
+            "ownPulls": [
+              {
+                "kind": "fantasyland",
+                "cards": ["2c", "2s", "3c", "4h", "5d", "5h", "7c", "7d", "9h", "Ac", "As", "Qs", "Td", "Th"]
+              }
+            ],
+            "opponentFinalBoards": {
+              "1": {
+                "top": ["7s", "Jh", "4c"],
+                "middle": ["3d", "Qh", "9s", "9c", "Qd"],
+                "bottom": ["8s", "Tc", "Qc", "Jd", "Js"]
+              }
+            }
+          },
+          {
+            "number": 3,
+            "handId": "test-hand-A3",
+            "status": "derived",
+            "context": {
+              "seats": 2,
+              "buttonSeat": 1,
+              "core": "pineapple",
+              "deckMode": "standard52",
+              "fantasylandCardsBySeat": { "0": 15, "1": 14 }
+            },
+            "ownPulls": [
+              {
+                "kind": "fantasyland",
+                "cards": ["2h", "3s", "4s", "5c", "5h", "5s", "6d", "6s", "7h", "8c", "Jc", "Js", "Qd", "Th", "Ts"]
+              }
+            ],
+            "opponentFinalBoards": {
+              "1": {
+                "top": ["9c", "4d", "As"],
+                "middle": ["Kh", "2d", "7s", "Tc", "Qh"],
+                "bottom": ["8d", "7d", "Ks", "3d", "Ah"]
+              }
+            }
+          },
+          {
+            "number": 4,
+            "handId": "test-hand-A4",
+            "status": "derived",
+            "context": {
+              "seats": 2,
+              "buttonSeat": 0,
+              "core": "pineapple",
+              "deckMode": "standard52",
+              "fantasylandCardsBySeat": { "0": null, "1": 16 }
+            },
+            "ownPulls": [
+              { "kind": "street", "street": 1, "cards": ["2s", "3s", "4h", "7h", "Kd"] },
+              { "kind": "street", "street": 2, "cards": ["2d", "9s", "Th"] },
+              { "kind": "street", "street": 3, "cards": ["8c", "8d", "Kc"] },
+              { "kind": "street", "street": 4, "cards": ["3h", "5s", "6s"] },
+              { "kind": "street", "street": 5, "cards": ["2h", "4c", "Ad"] }
+            ],
+            "opponentFinalBoards": {
+              "1": {
+                "top": ["Kh", "Jc", "9d"],
+                "middle": ["6d", "5c", "8s", "6c", "7s"],
+                "bottom": ["3c", "5d", "4d", "5h", "Ts"]
+              }
+            }
+          }
+        ]
+      },
+      "errorPath": "$.hands[0].opponentFinalBoards.x"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "description": "Real drand quicknet beacons for signature tests. Fetched on 2026-11-30 from the three relays listed in SPEC.md, which returned identical values. randomness = SHA-256(signature).",
+  "chain": {
+    "hash": "52db9ba70e0cc0f6eaf7803dd07447a1f5477735fd3f661792ba94600c84e971",
+    "schemeID": "bls-unchained-g1-rfc9380",
+    "publicKey": "83cf0f2896adee7eb8b5f01fcad3912212c437e0073e911fb90022d3e760183c8c4b450b6a0a6c3ac6a5776a2d1064510d1fec758c921cc22b0e17e63aaf4bcb5ed66304de9cf809bd274ca73bab4af5a6e9c76a4bc09e76eae8991ef5ece45a",
+    "genesisTime": 1692803367,
+    "period": 3
+  },
+  "rounds": [
+    {
+      "round": 1,
+      "signature": "b55e7cb2d5c613ee0b2e28d6750aabbb78c39dcc96bd9d38c2c2e12198df95571de8e8e402a0cc48871c7089a2b3af4b",
+      "randomness": "1466a6cd24e327188770752f6134001c64d6efcc590ccc26b721611ad96f165a"
+    },
+    {
+      "round": 2,
+      "signature": "b6b6a585449b66eb12e875b64fcbab3799861a00e4dbf092d99e969a5eac57dd3f798acf61e705fe4f093db926626807",
+      "randomness": "5782d6987841c654515a0e72b2d1ebb4e741234042c37cb19608ae50d93fb60c"
+    },
+    {
+      "round": 1000000,
+      "signature": "83ad29e4c409f9470fc2ef02f90214df49e02b441a1a241a82d622d9f608ef98fd8b11a029f1bee9d9e83b45088abe72",
+      "randomness": "b22aad4794f7451896f7a371aa46106fd84d919f3f569acd5b2fddf1d1440af3"
+    },
+    {
+      "round": 12345678,
+      "signature": "b0a199d51b7c29117d2155c4fc2322dbacd9d1e1f11da5b5c0e4e19947e4aaf634970e85eceef450681d27baa3a03f20",
+      "randomness": "47175ae9652cb6704c2b509e5d2aa03b609e67039251ff1e162282136c515bf0"
+    },
+    {
+      "round": 34298452,
+      "signature": "92f689991c5de9edd431be99a00d55642413ffcb54e20ca4a8a6fb882af0acd731332e8eda6bd3b2da4e0604e9c40cc2",
+      "randomness": "b7dd70cb38e2260e437d6efce6f3e95f0592000a96749ec0ab8e331d83f6b477"
+    },
+    {
+      "round": 34425000,
+      "signature": "90b03df461f6e8e78828833051d83771523cfc239cea0bb46fc363bc1f5d4e1b328a8972623d43e2de5ca9b9e80d5a44",
+      "randomness": "b5aad3a59d649ee8993e93c2b2a61c737fbb8c83e260514600ded6fdc0deb4fa"
+    },
+    {
+      "round": 34425001,
+      "signature": "b9cf41187932c025908eeae97e47aa010d6986ebd3c7aa050f7cf9c653484aaf078ca8e2c6cd0dbc5a93a09c6e7d6a65",
+      "randomness": "b426fdb07c647ec7cac5cc5431aa20bb4d9ceaf37aa122595297380789e73b74"
+    },
+    {
+      "round": 34425002,
+      "signature": "99f3dc38ac5e3960b9ed924c72fa5ed23885a74977440e9772105db1a514a19967ed8697afb1868125a50f9942ad3c9f",
+      "randomness": "07a3977b12c5ecf500be3c7bca555b0ba5dd65c58555dd874d3c5a2a5aa2486a"
+    }
+  ],
+  "invalid": [
+    {
+      "description": "Signature of round 1 presented for round 2",
+      "round": 2,
+      "signature": "b55e7cb2d5c613ee0b2e28d6750aabbb78c39dcc96bd9d38c2c2e12198df95571de8e8e402a0cc48871c7089a2b3af4b"
+    },
+    {
+      "description": "Signature of round 2 with its last hex digit changed",
+      "round": 2,
+      "signature": "b6b6a585449b66eb12e875b64fcbab3799861a00e4dbf092d99e969a5eac57dd3f798acf61e705fe4f093db926626806"
+    },
+    {
+      "description": "Signature of round 1 with a byte changed inside the x coordinate",
+      "round": 1,
+      "signature": "b55e7cb2d5c613ee0b2e28d6750aabbb78c39dcc86bd9d38c2c2e12198df95571de8e8e402a0cc48871c7089a2b3af4b"
+    },
+    {
+      "description": "48 zero bytes (not a valid compressed G1 point)",
+      "round": 1,
+      "signature": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+    }
+  ]
+}

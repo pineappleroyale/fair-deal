@@ -1,0 +1,33 @@
+{
+  "description": "Index generator of pineapple-deck-v1 for one deck seed. words are the first words of the stream; draws call nextIndex(n) in order on a fresh generator, and wordsConsumed counts every word read so far, rejected ones included.",
+  "deckSeed": "07534cfd16be8880e74a82c14199031f75ddc89e60d5f838ae1082fe99add001",
+  "words": [1502948716, 1131604235, 253692598, 913769748, 1298373861, 1146708404, 4026983875, 442119652, 2421693293, 2463813417, 1512409816, 3308377663, 3700168968, 686932064, 3274398125, 2008513883, 1533576925, 3811813683, 2424421192, 337044653, 3373556823, 4030713543, 4186514265, 449060438, 2494168759, 3632957690, 1900532694, 2788648781, 561487592, 2735289937, 4203716693, 1441781325, 223599094, 3846686301, 3477341257, 1225754463, 288541718, 3177029417, 514346981, 2145506219, 1701010582, 1183923977, 75609421, 3950820797, 3517442128, 1061586387, 906550191, 3175140929],
+  "draws": [
+    { "n": 2, "index": 0, "wordsConsumed": 1 },
+    { "n": 3, "index": 2, "wordsConsumed": 2 },
+    { "n": 52, "index": 42, "wordsConsumed": 3 },
+    { "n": 54, "index": 0, "wordsConsumed": 4 },
+    { "n": 4294967296, "index": 1298373861, "wordsConsumed": 5 },
+    { "n": 4294967295, "index": 1146708404, "wordsConsumed": 6 },
+    { "n": 2147483649, "index": 442119652, "wordsConsumed": 8 },
+    { "n": 2147483649, "index": 1512409816, "wordsConsumed": 11 },
+    { "n": 2147483649, "index": 686932064, "wordsConsumed": 14 },
+    { "n": 2147483649, "index": 2008513883, "wordsConsumed": 16 },
+    { "n": 2147483649, "index": 1533576925, "wordsConsumed": 17 },
+    { "n": 2147483649, "index": 337044653, "wordsConsumed": 20 },
+    { "n": 2147483649, "index": 449060438, "wordsConsumed": 24 },
+    { "n": 2147483649, "index": 1900532694, "wordsConsumed": 27 },
+    { "n": 2147483649, "index": 561487592, "wordsConsumed": 29 },
+    { "n": 2147483649, "index": 1441781325, "wordsConsumed": 32 },
+    { "n": 2147483649, "index": 223599094, "wordsConsumed": 33 },
+    { "n": 2147483649, "index": 1225754463, "wordsConsumed": 36 },
+    { "n": 3221225473, "index": 288541718, "wordsConsumed": 37 },
+    { "n": 3221225473, "index": 3177029417, "wordsConsumed": 38 },
+    { "n": 3221225473, "index": 514346981, "wordsConsumed": 39 },
+    { "n": 3221225473, "index": 2145506219, "wordsConsumed": 40 },
+    { "n": 3221225473, "index": 1701010582, "wordsConsumed": 41 },
+    { "n": 3221225473, "index": 1183923977, "wordsConsumed": 42 },
+    { "n": 3221225473, "index": 75609421, "wordsConsumed": 43 },
+    { "n": 3221225473, "index": 1061586387, "wordsConsumed": 46 }
+  ]
+}

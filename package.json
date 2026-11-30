@@ -1,0 +1,49 @@
+{
+  "name": "@pineappleroyale/fair-deal-core",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Reference implementation of pineapple-deck-v1, the verifiable card dealing of Pineapple Royale.",
+  "license": "MIT",
+  "author": "Pineapple Royale",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pineappleroyale/fair-deal.git"
+  },
+  "homepage": "https://github.com/pineappleroyale/fair-deal#readme",
+  "type": "module",
+  "sideEffects": false,
+  "files": [
+    "dist"
+  ],
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./deal": {
+      "types": "./dist/deal.d.ts",
+      "default": "./dist/deal.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "rm -rf dist && tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json && tsc -p tsconfig.test.json --noEmit",
+    "test": "vitest run",
+    "vectors": "node scripts/generate-vectors.mjs"
+  },
+  "dependencies": {
+    "@noble/curves": "2.4.0",
+    "@noble/hashes": "2.4.0"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.7",
+    "typescript": "5.7.3",
+    "vitest": "5.1.2"
+  }
+}

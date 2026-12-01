@@ -2,14 +2,24 @@ import { readdirSync, statSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { readRepoFile, readVector, type DealsVector } from "./helpers.js";
 
+const filesIn = (dir: string): string[] =>
+  readdirSync(new URL(`../${dir}/`, import.meta.url)).map((name) => `${dir}/${name}`);
+
 const PUBLIC_TEXT_FILES = [
   "README.md",
   "SPEC.md",
   "SECURITY.md",
   "test-vectors/README.md",
   "package.json",
-  ...readdirSync(new URL("../src/", import.meta.url)).map((name) => `src/${name}`),
-  ...readdirSync(new URL("../scripts/", import.meta.url)).map((name) => `scripts/${name}`),
+  ...filesIn("src"),
+  ...filesIn("scripts"),
+  ...filesIn(".github/workflows"),
+  // The web verifier: its page, source and build steps.
+  "web/index.html",
+  "web/package.json",
+  "web/vite.config.ts",
+  ...filesIn("web/src"),
+  ...filesIn("web/scripts"),
 ].filter((name) => statSync(new URL(`../${name}`, import.meta.url)).isFile());
 
 // Public wording: the scheme makes deals verifiable; it is not a certification or an endorsement.

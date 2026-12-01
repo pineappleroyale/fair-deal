@@ -12,11 +12,9 @@ This repository holds:
 - [`src/`](src/): the reference implementation in TypeScript, also used by the game to
   deal;
 - [`test-vectors/`](test-vectors/): test vectors that every implementation must
-  reproduce.
-
-Status: the specification and reference implementation are in place. The web verifier,
-built from this repository, will be published at
-<https://pineappleroyale.github.io/fair-deal/>.
+  reproduce;
+- [`web/`](web/): the web verifier, a single HTML page that checks a proof in the
+  browser. Each release publishes it at <https://pineappleroyale.github.io/fair-deal/>.
 
 ## How it works
 
@@ -54,6 +52,39 @@ were neither chosen nor altered. Each hand gets one of these statuses:
 
 This is a cryptographic verification by the players themselves. It is not an accredited
 RNG test, and does not replace one where a jurisdiction requires it.
+
+## Web verifier
+
+The page at <https://pineappleroyale.github.io/fair-deal/> checks a round's proof
+without the app. The app opens it with the proof in the link, after `#v1.`: the proof
+JSON compressed with `deflate-raw`, then encoded in base64url. The part of a link after
+`#` is never sent to any server. A player can also open a proof file exported from the
+app. The page then fetches the drand round from the relays, verifies its signature and
+runs every check in the browser. It shows one line per check, the status of each hand,
+and, under "Technical details", the hashes and the recomputed decks in dealing order.
+
+The page is a single `index.html` file, built from [`web/`](web/) with no external
+resources, so it also works when saved and opened from disk. Its
+Content-Security-Policy allows only its own inline script and style, by hash, and lets
+it connect only to the three drand relays. Proof content is always rendered as text.
+
+### Checking the page
+
+Each release is built by GitHub Actions from a version tag on `main`. The release
+workflow records a build provenance attestation for `index.html`, attaches the file and
+its SHA-256 to the [GitHub release](https://github.com/pineappleroyale/fair-deal/releases),
+and deploys the same file to GitHub Pages. The page shows the commit it was built from.
+
+To check the page, download it from the release or from the site, then verify its
+attestation with the [GitHub CLI](https://cli.github.com/):
+
+```bash
+curl -sSfo index.html https://pineappleroyale.github.io/fair-deal/index.html
+gh attestation verify index.html --owner pineappleroyale
+```
+
+The page stays on `github.io`, without a custom domain: only a GitHub Pages deployment
+from this repository can change what that address serves.
 
 ## Example: a deck in dealing order
 
@@ -170,8 +201,19 @@ npm run build    # rebuilds dist/, which is committed
 npm run vectors  # regenerates test-vectors/ and the examples in README.md and SPEC.md from dist/
 ```
 
+The web verifier has its own dependencies in `web/`. It uses the committed `dist/` of
+the root package, so install the root dependencies first:
+
+```bash
+cd web
+npm ci
+npm test
+npm run build    # writes web/dist/index.html, with its Content-Security-Policy
+```
+
 CI runs the type checks, the tests, the build and the vector generation on every push,
-and fails if any committed file changes.
+then type checks, tests and builds the web verifier, and fails if any committed file
+changes.
 
 ## Security
 

@@ -34,7 +34,7 @@
   "scripts": {
     "build": "rm -rf dist && tsc -p tsconfig.build.json",
     "typecheck": "tsc -p tsconfig.json && tsc -p tsconfig.test.json --noEmit",
-    "test": "vitest run",
+    "test": "vitest run --dir test",
     "vectors": "node scripts/generate-vectors.mjs"
   },
   "dependencies": {

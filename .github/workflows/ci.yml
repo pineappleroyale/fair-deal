@@ -2,7 +2,11 @@ name: CI
 
 on:
   push:
+    branches:
+      - "**"
   workflow_dispatch:
+  # Called by release.yml, so a release is only built once every check passes on the tagged commit.
+  workflow_call:
 
 permissions:
   contents: read
@@ -20,6 +24,9 @@ jobs:
         with:
           node-version-file: .nvmrc
           cache: npm
+          cache-dependency-path: |
+            package-lock.json
+            web/package-lock.json
 
       - run: npm ci
 
@@ -31,6 +38,22 @@ jobs:
         run: |
           npm run build
           npm run vectors
+
+      - name: Install the web verifier's dependencies
+        run: npm ci
+        working-directory: web
+
+      - name: Type check the web verifier
+        run: npm run typecheck
+        working-directory: web
+
+      - name: Test the web verifier
+        run: npm test
+        working-directory: web
+
+      - name: Build the web verifier
+        run: npm run build
+        working-directory: web
 
       - name: Fail on any change to committed files
         run: |

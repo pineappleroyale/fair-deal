@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Fair deal verifier · Pineapple Royale</title>
+    <meta name="description" content="Check the deal of a Pineapple Royale round from its proof, independently of the app." />
+    <link rel="icon" href="data:," />
+    <script type="module" src="./src/main.ts"></script>
+  </head>
+  <body>
+    <header class="page-header">
+      <p class="brand">Pineapple Royale</p>
+      <h1>Fair deal verifier</h1>
+      <p class="lead">
+        This page checks the deal of a Pineapple Royale round, independently of the app. It recomputes every hand
+        from the seed revealed at the end of the round and from drand public randomness, then compares the result
+        with the cards your device recorded.
+      </p>
+    </header>
+
+    <main>
+      <section class="open" aria-label="Open a proof">
+        <p>Open a proof link from the app, or choose a proof file exported from the app.</p>
+        <p class="actions">
+          <input id="proof-file" class="visually-hidden" type="file" accept=".json,application/json" />
+          <label class="button" for="proof-file">Choose a proof file</label>
+          <span class="muted">or drop it on this page.</span>
+        </p>
+        <p class="muted small">
+          Everything runs in your browser. The proof is never uploaded: the page only requests the drand round
+          from the public drand relays.
+        </p>
+      </section>
+
+      <div id="result" tabindex="-1" aria-live="polite"></div>
+    </main>
+
+    <footer class="page-footer small">
+      <p>Public randomness: drand · League of Entropy.</p>
+      <p>
+        This is a cryptographic verification by the players themselves. It is not an accredited RNG test, and does
+        not replace one where a jurisdiction requires it.
+      </p>
+      <p>
+        <a href="https://github.com/pineappleroyale/fair-deal/blob/main/SPEC.md" target="_blank" rel="noopener noreferrer">Specification</a>
+        ·
+        <a href="https://github.com/pineappleroyale/fair-deal" target="_blank" rel="noopener noreferrer">Source code</a>
+        ·
+        <a href="https://github.com/pineappleroyale/fair-deal/releases" target="_blank" rel="noopener noreferrer">Releases</a>
+      </p>
+      <p>Built from commit <span id="source-commit" class="mono">unknown</span>.</p>
+      <p>
+        To check a downloaded copy of this page:
+        <code class="mono">gh attestation verify index.html --owner pineappleroyale</code>
+      </p>
+    </footer>
+  </body>
+</html>
